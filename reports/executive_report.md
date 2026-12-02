@@ -1,11 +1,11 @@
 # BOT-ARQ V4.8 - Reporte Ejecutivo Automatico
 
-**Actualizado:** 2026-12-01T03:20:06Z
+**Actualizado:** 2026-12-02T11:25:42Z
 **Estado:** BLOQUEADO
-**Titular:** BOT-ARQ en modo BLOQUEADO. Mercado DÉBIL.
+**Titular:** BOT-ARQ en modo BLOQUEADO. Mercado NEUTRO.
 
 ## Resumen
-- Mercado: DÉBIL
+- Mercado: NEUTRO
 - Capital total estimado USD: 5834.3
 - G/P total estimada USD: 834.3
 - Operaciones abiertas: 0
@@ -15,13 +15,16 @@
 - Backtest profit factor: 1.14
 
 ## Alertas
-- Estado operativo BLOQUEADO: SIN BLOQUEOS
-- 1 tickers omitidos por fallos de datos.
+- Estado operativo BLOQUEADO: Bloqueo operativo por drawdown máximo: 27.55%
 - Diagnóstico general marca riesgo ALTO.
 - Reglas operativas V4.4 en estado BLOQUEADO.
 
 ## Top oportunidades
-- Sin oportunidades BUY/BUY STRONG.
+- DIS · BUY STRONG · score 90.7 · R/R 1.63
+- XLY · BUY STRONG · score 90.4 · R/R 1.63
+- CME · BUY STRONG · score 90.0 · R/R 1.63
+- CMG · BUY · score 81.8 · R/R 1.63
+- HPQ · BUY · score 81.0 · R/R 1.63
 
 ## Conclusión
 No abrir nuevas posiciones hasta que bajen riesgo, exposicion o drawdown. Mantener seguimiento de cartera abierta.

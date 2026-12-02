@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-01T03:20:06Z",
+  "updated": "2026-12-02T11:25:42Z",
   "version": "V4.8",
   "status": "BLOQUEADO",
-  "headline": "BOT-ARQ en modo BLOQUEADO. Mercado DÉBIL.",
+  "headline": "BOT-ARQ en modo BLOQUEADO. Mercado NEUTRO.",
   "summary": {
-    "mercado": "DÉBIL",
+    "mercado": "NEUTRO",
     "estado_operativo": "BLOQUEADO",
     "capital_total_estimado_usd": 5834.3,
     "ganancia_total_estimada_usd": 834.3,
@@ -16,11 +16,61 @@
     "backtest_profit_factor": 1.14,
     "backtest_operaciones": 300
   },
-  "top_opportunities": [],
+  "top_opportunities": [
+    {
+      "ticker": "DIS",
+      "sector": "Entretenimiento",
+      "senal_bot": "BUY STRONG",
+      "score": 90.7,
+      "riesgo": "MEDIO",
+      "rr": 1.63,
+      "precio": 130.98,
+      "objetivo": 138.38
+    },
+    {
+      "ticker": "XLY",
+      "sector": "ETF Consumo",
+      "senal_bot": "BUY STRONG",
+      "score": 90.4,
+      "riesgo": "BAJO",
+      "rr": 1.63,
+      "precio": 121.41,
+      "objetivo": 127.53
+    },
+    {
+      "ticker": "CME",
+      "sector": "Trading",
+      "senal_bot": "BUY STRONG",
+      "score": 90.0,
+      "riesgo": "BAJO",
+      "rr": 1.63,
+      "precio": 318.83,
+      "objetivo": 332.26
+    },
+    {
+      "ticker": "CMG",
+      "sector": "Consumo",
+      "senal_bot": "BUY",
+      "score": 81.8,
+      "riesgo": "BAJO",
+      "rr": 1.63,
+      "precio": 38.34,
+      "objetivo": 40.77
+    },
+    {
+      "ticker": "HPQ",
+      "sector": "Tecnología",
+      "senal_bot": "BUY",
+      "score": 81.0,
+      "riesgo": "BAJO",
+      "rr": 1.63,
+      "precio": 30.54,
+      "objetivo": 33.62
+    }
+  ],
   "open_positions": [],
   "alerts": [
-    "Estado operativo BLOQUEADO: SIN BLOQUEOS",
-    "1 tickers omitidos por fallos de datos.",
+    "Estado operativo BLOQUEADO: Bloqueo operativo por drawdown máximo: 27.55%",
     "Diagnóstico general marca riesgo ALTO.",
     "Reglas operativas V4.4 en estado BLOQUEADO."
   ],
