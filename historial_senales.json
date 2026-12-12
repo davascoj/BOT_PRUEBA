@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "11-12-2026 01:16 AM Colombia",
+  "actualizado": "12-12-2026 01:14 AM Colombia",
   "operaciones": [
     {
       "id": "2026-06-18-VOO",
@@ -17353,7 +17353,7 @@
         "ultima_accion_cerrada": "IWM"
       },
       {
-        "fecha": "2026-12-11",
+        "fecha": "2026-12-12",
         "capital_cerrado_usd": 5834.3,
         "capital_total_estimado_usd": 5834.3,
         "ganancia_total_estimada_usd": 834.3,
@@ -17363,12 +17363,12 @@
     "benchmark": {
       "fecha_inicio": "2026-05-18",
       "bot_rentabilidad_neta_pct": 16.69,
-      "spy_rentabilidad_pct": -4.28,
-      "qqq_rentabilidad_pct": -10.19,
-      "bot_vs_spy_alpha_pct": 20.97,
-      "bot_vs_qqq_alpha_pct": 26.88,
-      "capital_si_spy_usd": 4786.0,
-      "capital_si_qqq_usd": 4490.5
+      "spy_rentabilidad_pct": -4.03,
+      "qqq_rentabilidad_pct": -9.06,
+      "bot_vs_spy_alpha_pct": 20.72,
+      "bot_vs_qqq_alpha_pct": 25.75,
+      "capital_si_spy_usd": 4798.5,
+      "capital_si_qqq_usd": 4547.0
     },
     "rendimiento_por_sector": [
       {
