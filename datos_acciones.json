@@ -1,5 +1,5 @@
 {
-  "actualizado": "15-12-2026 05:24 AM Colombia",
+  "actualizado": "16-12-2026 01:12 AM Colombia",
   "version_bot": "V4.8 REPORTE EJECUTIVO",
   "contexto_mercado": {
     "estado": "DÉBIL",
@@ -18,22 +18,22 @@
         "ticker": "BTC-USD",
         "estado": "DÉBIL",
         "score": -6,
-        "mom20": -25.21,
-        "mom5": -3.66
+        "mom20": -26.0,
+        "mom5": -4.69
       },
       "CL=F": {
         "ticker": "CL=F",
         "estado": "DÉBIL",
         "score": -6,
-        "mom20": -10.22,
-        "mom5": -6.48
+        "mom20": -11.17,
+        "mom5": -6.84
       },
       "ETH-USD": {
         "ticker": "ETH-USD",
         "estado": "DÉBIL",
         "score": -6,
-        "mom20": -18.35,
-        "mom5": -4.67
+        "mom20": -17.02,
+        "mom5": -3.11
       },
       "QQQ": {
         "ticker": "QQQ",
@@ -78,8 +78,8 @@
       "energia": {
         "estado": "NO ACOMPAÑA",
         "score": -8,
-        "mom20_prom": -10.25,
-        "detalle": "XLE -10.28% · CL=F -10.22%",
+        "mom20_prom": -10.72,
+        "detalle": "XLE -10.28% · CL=F -11.17%",
         "drivers": [
           "XLE",
           "CL=F"
@@ -88,8 +88,8 @@
       "cripto": {
         "estado": "NO ACOMPAÑA",
         "score": -8,
-        "mom20_prom": -21.78,
-        "detalle": "BTC-USD -25.21% · ETH-USD -18.35%",
+        "mom20_prom": -21.51,
+        "detalle": "BTC-USD -26.0% · ETH-USD -17.02%",
         "drivers": [
           "BTC-USD",
           "ETH-USD"
@@ -169,13 +169,8 @@
     "ok": 275,
     "fallidos": 1,
     "en_cooldown": 1,
-    "omitidos_en_ejecucion": 1,
-    "omitidos": [
-      {
-        "ticker": "ROKU",
-        "motivo": "Cooldown hasta 2026-12-16 tras 7 fallos"
-      }
-    ],
+    "omitidos_en_ejecucion": 0,
+    "omitidos": [],
     "fallos_recientes": [
       {
         "ticker": "ROKU",
@@ -183,10 +178,10 @@
         "last_success_date": "2026-11-06",
         "last_success_at": "06-11-2026 06:51 PM Colombia",
         "success_count": 557,
-        "fail_count": 7,
+        "fail_count": 8,
         "action": "SKIP_TEMPORAL",
-        "last_failure_date": "2026-12-09",
-        "last_failure_at": "09-12-2026 10:48 PM Colombia",
+        "last_failure_date": "2026-12-16",
+        "last_failure_at": "16-12-2026 01:12 AM Colombia",
         "last_error": "SIN DATOS EN YAHOO/YFINANCE"
       }
     ],
@@ -1464,13 +1459,13 @@
       "Confirmacion": "MEDIA",
       "Mercado": "DÉBIL",
       "Contexto sector": "NO ACOMPAÑA",
-      "Drivers sector": "XLE -10.28% · CL=F -10.22%",
+      "Drivers sector": "XLE -10.28% · CL=F -11.17%",
       "Riesgo": "MEDIO",
       "Hot Score": "🔥",
       "Senal": "VIGILAR",
       "Senal Bot": "HOLD",
       "Razones": "Precio sobre MA20; MA20 sobre MA50; Tendencia larga positiva; RSI saludable; Fuerte vs QQQ",
-      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -10.22%; MACD sin confirmar",
+      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -11.17%; MACD sin confirmar",
       "Score calidad": 50.6
     },
     {
@@ -1514,7 +1509,7 @@
       "Momentum 20D": -4.97,
       "Momentum 60D": -27.17,
       "Fuerza relativa": 2.1,
-      "Volumen relativo": 1.08,
+      "Volumen relativo": 1.09,
       "ATR": 61.41,
       "ATR %": 8.3,
       "Entrada min": 718.16,
@@ -1535,7 +1530,7 @@
       "Senal Bot": "HOLD",
       "Razones": "Precio sobre MA20; Tendencia larga positiva; RSI saludable; MACD positivo; MACD mejorando",
       "Alertas": "Mercado débil; Sector no acompaña: SOXX -13.36% · QQQ -7.07%; Momentum 5D extendido; Volatilidad alta",
-      "Score calidad": 50.0
+      "Score calidad": 50.1
     },
     {
       "Accion": "PLTR",
@@ -1546,7 +1541,7 @@
       "Momentum 20D": 4.7,
       "Momentum 60D": -0.99,
       "Fuerza relativa": 11.77,
-      "Volumen relativo": 0.83,
+      "Volumen relativo": 0.84,
       "ATR": 8.2,
       "ATR %": 4.66,
       "Entrada min": 173.02,
@@ -1567,7 +1562,7 @@
       "Senal Bot": "HOLD",
       "Razones": "Precio sobre MA20; Tendencia larga positiva; RSI saludable; MACD positivo; Fuerte vs QQQ",
       "Alertas": "Mercado débil; Sector no acompaña: QQQ -7.07% · ARKK -7.83% · SPY -7.55%",
-      "Score calidad": 49.7
+      "Score calidad": 49.8
     },
     {
       "Accion": "GEN",
@@ -2634,7 +2629,7 @@
       "Momentum 20D": -5.65,
       "Momentum 60D": -16.4,
       "Fuerza relativa": 1.42,
-      "Volumen relativo": 0.6,
+      "Volumen relativo": 0.61,
       "ATR": 7.69,
       "ATR %": 2.29,
       "Entrada min": 332.67,
@@ -3210,7 +3205,7 @@
       "Momentum 20D": -7.07,
       "Momentum 60D": -12.34,
       "Fuerza relativa": -0.0,
-      "Volumen relativo": 0.69,
+      "Volumen relativo": 0.7,
       "ATR": 16.04,
       "ATR %": 2.54,
       "Entrada min": 626.19,
@@ -3231,7 +3226,7 @@
       "Senal Bot": "SELL / EVITAR",
       "Razones": "Tendencia larga positiva; MACD positivo",
       "Alertas": "Mercado débil; Precio bajo MA20; Volumen bajo; Lejos del máximo 20D",
-      "Score calidad": 25.4
+      "Score calidad": 25.5
     },
     {
       "Accion": "ISRG",
@@ -4202,7 +4197,7 @@
       "Momentum 20D": -5.99,
       "Momentum 60D": -8.16,
       "Fuerza relativa": 1.08,
-      "Volumen relativo": 1.14,
+      "Volumen relativo": 1.15,
       "ATR": 4.71,
       "ATR %": 1.8,
       "Entrada min": 259.27,
@@ -4298,7 +4293,7 @@
       "Momentum 20D": -7.55,
       "Momentum 60D": -8.44,
       "Fuerza relativa": -0.48,
-      "Volumen relativo": 0.84,
+      "Volumen relativo": 0.85,
       "ATR": 11.57,
       "ATR %": 1.66,
       "Entrada min": 693.38,
@@ -4554,7 +4549,7 @@
       "Momentum 20D": -15.05,
       "Momentum 60D": -15.48,
       "Fuerza relativa": -7.98,
-      "Volumen relativo": 1.78,
+      "Volumen relativo": 1.79,
       "ATR": 7.32,
       "ATR %": 2.49,
       "Entrada min": 291.53,
@@ -4650,7 +4645,7 @@
       "Momentum 20D": -14.46,
       "Momentum 60D": -37.01,
       "Fuerza relativa": -7.39,
-      "Volumen relativo": 0.76,
+      "Volumen relativo": 0.77,
       "ATR": 1.73,
       "ATR %": 4.59,
       "Entrada min": 37.14,
@@ -5130,7 +5125,7 @@
       "Momentum 20D": -38.93,
       "Momentum 60D": -56.95,
       "Fuerza relativa": -31.86,
-      "Volumen relativo": 2.01,
+      "Volumen relativo": 2.02,
       "ATR": 0.8,
       "ATR %": 6.6,
       "Entrada min": 11.77,
@@ -5194,7 +5189,7 @@
       "Momentum 20D": -26.3,
       "Momentum 60D": -43.54,
       "Fuerza relativa": -19.23,
-      "Volumen relativo": 1.03,
+      "Volumen relativo": 1.04,
       "ATR": 0.23,
       "ATR %": 7.81,
       "Entrada min": 2.89,
@@ -5290,7 +5285,7 @@
       "Momentum 20D": -26.9,
       "Momentum 60D": -46.47,
       "Fuerza relativa": -19.83,
-      "Volumen relativo": 0.91,
+      "Volumen relativo": 0.92,
       "ATR": 0.23,
       "ATR %": 8.52,
       "Entrada min": 2.61,
@@ -5311,7 +5306,7 @@
       "Senal Bot": "SELL / EVITAR",
       "Razones": "MACD positivo",
       "Alertas": "Mercado débil; Precio bajo MA20; Tendencia larga débil; Momentum negativo; Débil vs QQQ",
-      "Score calidad": 1.6
+      "Score calidad": 1.7
     },
     {
       "Accion": "LRCX",
@@ -5432,13 +5427,13 @@
       "Confirmacion": "MEDIA",
       "Mercado": "DÉBIL",
       "Contexto sector": "NO ACOMPAÑA",
-      "Drivers sector": "XLE -10.28% · CL=F -10.22%",
+      "Drivers sector": "XLE -10.28% · CL=F -11.17%",
       "Riesgo": "MEDIO",
       "Hot Score": "🔥",
       "Senal": "NO COMPRAR",
       "Senal Bot": "SELL / EVITAR",
       "Razones": "Tendencia larga positiva; RSI saludable; MACD positivo; Fuerte vs QQQ",
-      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -10.22%; Precio bajo MA20; Momentum negativo",
+      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -11.17%; Precio bajo MA20; Momentum negativo",
       "Score calidad": 29.6
     },
     {
@@ -5482,7 +5477,7 @@
       "Momentum 20D": 1.87,
       "Momentum 60D": -3.73,
       "Fuerza relativa": 8.94,
-      "Volumen relativo": 1.39,
+      "Volumen relativo": 1.41,
       "ATR": 26.35,
       "ATR %": 8.46,
       "Entrada min": 302.32,
@@ -5503,7 +5498,7 @@
       "Senal Bot": "SELL / EVITAR",
       "Razones": "MA20 sobre MA50; Tendencia larga positiva; RSI saludable; Fuerte vs QQQ",
       "Alertas": "Mercado débil; Sector no acompaña: QQQ -7.07% · ARKK -7.83% · SPY -7.55%; Precio bajo MA20; MACD sin confirmar; Momentum negativo",
-      "Score calidad": 20.5
+      "Score calidad": 20.6
     },
     {
       "Accion": "ORCL",
@@ -5514,7 +5509,7 @@
       "Momentum 20D": -21.34,
       "Momentum 60D": -32.96,
       "Fuerza relativa": -14.27,
-      "Volumen relativo": 2.06,
+      "Volumen relativo": 2.1,
       "ATR": 5.76,
       "ATR %": 5.84,
       "Entrada min": 96.58,
@@ -5592,13 +5587,13 @@
       "Confirmacion": "MEDIA",
       "Mercado": "DÉBIL",
       "Contexto sector": "NO ACOMPAÑA",
-      "Drivers sector": "XLE -10.28% · CL=F -10.22%",
+      "Drivers sector": "XLE -10.28% · CL=F -11.17%",
       "Riesgo": "MEDIO",
       "Hot Score": "",
       "Senal": "NO COMPRAR",
       "Senal Bot": "SELL / EVITAR",
       "Razones": "Precio sobre MA20; RSI saludable; MACD positivo; Fuerte vs QQQ",
-      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -10.22%; Tendencia larga débil; Momentum negativo",
+      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -11.17%; Tendencia larga débil; Momentum negativo",
       "Score calidad": 33.2
     },
     {
@@ -5834,7 +5829,7 @@
       "Momentum 20D": -5.98,
       "Momentum 60D": 19.93,
       "Fuerza relativa": 1.09,
-      "Volumen relativo": 1.18,
+      "Volumen relativo": 1.19,
       "ATR": 2.99,
       "ATR %": 6.02,
       "Entrada min": 48.6,
@@ -5855,7 +5850,7 @@
       "Senal Bot": "SELL / EVITAR",
       "Razones": "MA20 sobre MA50; Tendencia larga positiva; RSI saludable",
       "Alertas": "Mercado débil; Sector no acompaña: QQQ -7.07% · ARKK -7.83% · SPY -7.55%; Precio bajo MA20; MACD sin confirmar; Volatilidad alta",
-      "Score calidad": 25.1
+      "Score calidad": 25.2
     },
     {
       "Accion": "MRVL",
@@ -5866,7 +5861,7 @@
       "Momentum 20D": -5.9,
       "Momentum 60D": -39.59,
       "Fuerza relativa": 1.17,
-      "Volumen relativo": 0.74,
+      "Volumen relativo": 0.75,
       "ATR": 11.12,
       "ATR %": 7.54,
       "Entrada min": 143.62,
@@ -6040,13 +6035,13 @@
       "Confirmacion": "BAJA",
       "Mercado": "DÉBIL",
       "Contexto sector": "NO ACOMPAÑA",
-      "Drivers sector": "XLE -10.28% · CL=F -10.22%",
+      "Drivers sector": "XLE -10.28% · CL=F -11.17%",
       "Riesgo": "MEDIO",
       "Hot Score": "",
       "Senal": "NO COMPRAR",
       "Senal Bot": "SELL / EVITAR",
       "Razones": "RSI saludable; MACD positivo",
-      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -10.22%; Precio bajo MA20; Tendencia larga débil; Lejos del máximo 20D",
+      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -11.17%; Precio bajo MA20; Tendencia larga débil; Lejos del máximo 20D",
       "Score calidad": 15.4
     },
     {
@@ -6072,13 +6067,13 @@
       "Confirmacion": "BAJA",
       "Mercado": "DÉBIL",
       "Contexto sector": "NO ACOMPAÑA",
-      "Drivers sector": "XLE -10.28% · CL=F -10.22%",
+      "Drivers sector": "XLE -10.28% · CL=F -11.17%",
       "Riesgo": "MEDIO",
       "Hot Score": "",
       "Senal": "NO COMPRAR",
       "Senal Bot": "SELL / EVITAR",
       "Razones": "Tendencia larga positiva; RSI saludable; Fuerte vs QQQ",
-      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -10.22%; Precio bajo MA20; MACD sin confirmar; Momentum negativo",
+      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -11.17%; Precio bajo MA20; MACD sin confirmar; Momentum negativo",
       "Score calidad": 14.8
     },
     {
@@ -6264,13 +6259,13 @@
       "Confirmacion": "BAJA",
       "Mercado": "DÉBIL",
       "Contexto sector": "NO ACOMPAÑA",
-      "Drivers sector": "XLE -10.28% · CL=F -10.22%",
+      "Drivers sector": "XLE -10.28% · CL=F -11.17%",
       "Riesgo": "MEDIO",
       "Hot Score": "",
       "Senal": "NO COMPRAR",
       "Senal Bot": "SELL / EVITAR",
       "Razones": "Tendencia larga positiva; RSI saludable; MACD positivo",
-      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -10.22%; Precio bajo MA20; Momentum negativo; Débil vs QQQ",
+      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -11.17%; Precio bajo MA20; Momentum negativo; Débil vs QQQ",
       "Score calidad": 9.8
     },
     {
@@ -6346,7 +6341,7 @@
       "Momentum 20D": -17.84,
       "Momentum 60D": -16.88,
       "Fuerza relativa": -10.77,
-      "Volumen relativo": 0.85,
+      "Volumen relativo": 0.86,
       "ATR": 0.43,
       "ATR %": 6.07,
       "Entrada min": 6.94,
@@ -6360,14 +6355,14 @@
       "Confirmacion": "BAJA",
       "Mercado": "DÉBIL",
       "Contexto sector": "NO ACOMPAÑA",
-      "Drivers sector": "XLE -10.28% · CL=F -10.22%",
+      "Drivers sector": "XLE -10.28% · CL=F -11.17%",
       "Riesgo": "MEDIO",
       "Hot Score": "",
       "Senal": "NO COMPRAR",
       "Senal Bot": "SELL / EVITAR",
       "Razones": "RSI saludable; MACD positivo; MACD mejorando",
-      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -10.22%; Precio bajo MA20; Tendencia larga débil; Débil vs QQQ",
-      "Score calidad": 6.9
+      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -11.17%; Precio bajo MA20; Tendencia larga débil; Débil vs QQQ",
+      "Score calidad": 7.0
     },
     {
       "Accion": "BKR",
@@ -6392,13 +6387,13 @@
       "Confirmacion": "BAJA",
       "Mercado": "DÉBIL",
       "Contexto sector": "NO ACOMPAÑA",
-      "Drivers sector": "XLE -10.28% · CL=F -10.22%",
+      "Drivers sector": "XLE -10.28% · CL=F -11.17%",
       "Riesgo": "MEDIO",
       "Hot Score": "",
       "Senal": "NO COMPRAR",
       "Senal Bot": "SELL / EVITAR",
       "Razones": "MACD positivo",
-      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -10.22%; Precio bajo MA20; Tendencia larga débil; Momentum negativo",
+      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -11.17%; Precio bajo MA20; Tendencia larga débil; Momentum negativo",
       "Score calidad": 5.9
     },
     {
@@ -6506,7 +6501,7 @@
       "Momentum 20D": -14.77,
       "Momentum 60D": -27.6,
       "Fuerza relativa": -7.7,
-      "Volumen relativo": 1.02,
+      "Volumen relativo": 1.03,
       "ATR": 22.46,
       "ATR %": 5.41,
       "Entrada min": 407.02,
@@ -6552,13 +6547,13 @@
       "Confirmacion": "BAJA",
       "Mercado": "DÉBIL",
       "Contexto sector": "NO ACOMPAÑA",
-      "Drivers sector": "XLE -10.28% · CL=F -10.22%",
+      "Drivers sector": "XLE -10.28% · CL=F -11.17%",
       "Riesgo": "MEDIO",
       "Hot Score": "",
       "Senal": "NO COMPRAR",
       "Senal Bot": "SELL / EVITAR",
       "Razones": "MA20 sobre MA50; Fuerte vs QQQ",
-      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -10.22%; Precio bajo MA20; Tendencia larga débil; RSI débil",
+      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -11.17%; Precio bajo MA20; Tendencia larga débil; RSI débil",
       "Score calidad": 2.6
     },
     {
@@ -6584,13 +6579,13 @@
       "Confirmacion": "BAJA",
       "Mercado": "DÉBIL",
       "Contexto sector": "NO ACOMPAÑA",
-      "Drivers sector": "XLE -10.28% · CL=F -10.22%",
+      "Drivers sector": "XLE -10.28% · CL=F -11.17%",
       "Riesgo": "MEDIO",
       "Hot Score": "",
       "Senal": "NO COMPRAR",
       "Senal Bot": "SELL / EVITAR",
       "Razones": "MACD positivo; MACD mejorando",
-      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -10.22%; Precio bajo MA20; Tendencia larga débil; Volumen bajo",
+      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -11.17%; Precio bajo MA20; Tendencia larga débil; Volumen bajo",
       "Score calidad": 1.7
     },
     {
@@ -6648,13 +6643,13 @@
       "Confirmacion": "BAJA",
       "Mercado": "DÉBIL",
       "Contexto sector": "NO ACOMPAÑA",
-      "Drivers sector": "XLE -10.28% · CL=F -10.22%",
+      "Drivers sector": "XLE -10.28% · CL=F -11.17%",
       "Riesgo": "MEDIO",
       "Hot Score": "",
       "Senal": "NO COMPRAR",
       "Senal Bot": "SELL / EVITAR",
       "Razones": "Tendencia larga positiva",
-      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -10.22%; Precio bajo MA20; RSI débil; MACD sin confirmar",
+      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -11.17%; Precio bajo MA20; RSI débil; MACD sin confirmar",
       "Score calidad": 1.7
     },
     {
@@ -6680,13 +6675,13 @@
       "Confirmacion": "BAJA",
       "Mercado": "DÉBIL",
       "Contexto sector": "NO ACOMPAÑA",
-      "Drivers sector": "XLE -10.28% · CL=F -10.22%",
+      "Drivers sector": "XLE -10.28% · CL=F -11.17%",
       "Riesgo": "MEDIO",
       "Hot Score": "",
       "Senal": "NO COMPRAR",
       "Senal Bot": "SELL / EVITAR",
       "Razones": "Tendencia larga positiva",
-      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -10.22%; Precio bajo MA20; MACD sin confirmar; Momentum negativo",
+      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -11.17%; Precio bajo MA20; MACD sin confirmar; Momentum negativo",
       "Score calidad": 1.6
     },
     {
@@ -6968,13 +6963,13 @@
       "Confirmacion": "BAJA",
       "Mercado": "DÉBIL",
       "Contexto sector": "NO ACOMPAÑA",
-      "Drivers sector": "XLE -10.28% · CL=F -10.22%",
+      "Drivers sector": "XLE -10.28% · CL=F -11.17%",
       "Riesgo": "MEDIO",
       "Hot Score": "",
       "Senal": "NO COMPRAR",
       "Senal Bot": "SELL / EVITAR",
       "Razones": "Tendencia larga positiva",
-      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -10.22%; Precio bajo MA20; RSI débil; MACD sin confirmar",
+      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -11.17%; Precio bajo MA20; RSI débil; MACD sin confirmar",
       "Score calidad": 0.7
     },
     {
@@ -7000,13 +6995,13 @@
       "Confirmacion": "BAJA",
       "Mercado": "DÉBIL",
       "Contexto sector": "NO ACOMPAÑA",
-      "Drivers sector": "XLE -10.28% · CL=F -10.22%",
+      "Drivers sector": "XLE -10.28% · CL=F -11.17%",
       "Riesgo": "MEDIO",
       "Hot Score": "",
       "Senal": "NO COMPRAR",
       "Senal Bot": "SELL / EVITAR",
       "Razones": "Tendencia larga positiva",
-      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -10.22%; Precio bajo MA20; MACD sin confirmar; Momentum negativo",
+      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -11.17%; Precio bajo MA20; MACD sin confirmar; Momentum negativo",
       "Score calidad": 0.5
     },
     {
@@ -7032,13 +7027,13 @@
       "Confirmacion": "BAJA",
       "Mercado": "DÉBIL",
       "Contexto sector": "NO ACOMPAÑA",
-      "Drivers sector": "XLE -10.28% · CL=F -10.22%",
+      "Drivers sector": "XLE -10.28% · CL=F -11.17%",
       "Riesgo": "MEDIO",
       "Hot Score": "",
       "Senal": "NO COMPRAR",
       "Senal Bot": "SELL / EVITAR",
       "Razones": "Tendencia larga positiva",
-      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -10.22%; Precio bajo MA20; MACD sin confirmar; Momentum negativo",
+      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -11.17%; Precio bajo MA20; MACD sin confirmar; Momentum negativo",
       "Score calidad": 0.5
     },
     {
@@ -7128,13 +7123,13 @@
       "Confirmacion": "BAJA",
       "Mercado": "DÉBIL",
       "Contexto sector": "NO ACOMPAÑA",
-      "Drivers sector": "XLE -10.28% · CL=F -10.22%",
+      "Drivers sector": "XLE -10.28% · CL=F -11.17%",
       "Riesgo": "MEDIO",
       "Hot Score": "",
       "Senal": "NO COMPRAR",
       "Senal Bot": "SELL / EVITAR",
       "Razones": "RSI saludable; MACD positivo",
-      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -10.22%; Precio bajo MA20; Tendencia larga débil; Momentum negativo",
+      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -11.17%; Precio bajo MA20; Tendencia larga débil; Momentum negativo",
       "Score calidad": 0.0
     },
     {
@@ -7192,13 +7187,13 @@
       "Confirmacion": "BAJA",
       "Mercado": "DÉBIL",
       "Contexto sector": "NO ACOMPAÑA",
-      "Drivers sector": "XLE -10.28% · CL=F -10.22%",
+      "Drivers sector": "XLE -10.28% · CL=F -11.17%",
       "Riesgo": "MEDIO",
       "Hot Score": "",
       "Senal": "NO COMPRAR",
       "Senal Bot": "SELL / EVITAR",
       "Razones": "Tendencia larga positiva",
-      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -10.22%; Precio bajo MA20; MACD sin confirmar; Momentum negativo",
+      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -11.17%; Precio bajo MA20; MACD sin confirmar; Momentum negativo",
       "Score calidad": 0.0
     },
     {
@@ -7320,13 +7315,13 @@
       "Confirmacion": "BAJA",
       "Mercado": "DÉBIL",
       "Contexto sector": "NO ACOMPAÑA",
-      "Drivers sector": "XLE -10.28% · CL=F -10.22%",
+      "Drivers sector": "XLE -10.28% · CL=F -11.17%",
       "Riesgo": "MEDIO",
       "Hot Score": "",
       "Senal": "NO COMPRAR",
       "Senal Bot": "SELL / EVITAR",
       "Razones": "",
-      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -10.22%; Precio bajo MA20; Tendencia larga débil; MACD sin confirmar",
+      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -11.17%; Precio bajo MA20; Tendencia larga débil; MACD sin confirmar",
       "Score calidad": 0.0
     },
     {
@@ -7352,13 +7347,13 @@
       "Confirmacion": "BAJA",
       "Mercado": "DÉBIL",
       "Contexto sector": "NO ACOMPAÑA",
-      "Drivers sector": "XLE -10.28% · CL=F -10.22%",
+      "Drivers sector": "XLE -10.28% · CL=F -11.17%",
       "Riesgo": "MEDIO",
       "Hot Score": "",
       "Senal": "NO COMPRAR",
       "Senal Bot": "SELL / EVITAR",
       "Razones": "Tendencia larga positiva",
-      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -10.22%; Precio bajo MA20; RSI débil; MACD sin confirmar",
+      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -11.17%; Precio bajo MA20; RSI débil; MACD sin confirmar",
       "Score calidad": 0.0
     },
     {
@@ -7384,13 +7379,13 @@
       "Confirmacion": "BAJA",
       "Mercado": "DÉBIL",
       "Contexto sector": "NO ACOMPAÑA",
-      "Drivers sector": "XLE -10.28% · CL=F -10.22%",
+      "Drivers sector": "XLE -10.28% · CL=F -11.17%",
       "Riesgo": "MEDIO",
       "Hot Score": "",
       "Senal": "NO COMPRAR",
       "Senal Bot": "SELL / EVITAR",
       "Razones": "Tendencia larga positiva",
-      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -10.22%; Precio bajo MA20; RSI débil; MACD sin confirmar",
+      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -11.17%; Precio bajo MA20; RSI débil; MACD sin confirmar",
       "Score calidad": 0.0
     },
     {
@@ -7402,7 +7397,7 @@
       "Momentum 20D": -13.07,
       "Momentum 60D": -52.25,
       "Fuerza relativa": -6.0,
-      "Volumen relativo": 0.81,
+      "Volumen relativo": 0.82,
       "ATR": 3.86,
       "ATR %": 7.45,
       "Entrada min": 50.51,
@@ -7640,13 +7635,13 @@
       "Confirmacion": "BAJA",
       "Mercado": "DÉBIL",
       "Contexto sector": "NO ACOMPAÑA",
-      "Drivers sector": "XLE -10.28% · CL=F -10.22%",
+      "Drivers sector": "XLE -10.28% · CL=F -11.17%",
       "Riesgo": "MEDIO",
       "Hot Score": "",
       "Senal": "NO COMPRAR",
       "Senal Bot": "SELL / EVITAR",
       "Razones": "Tendencia larga positiva",
-      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -10.22%; Precio bajo MA20; RSI débil; MACD sin confirmar",
+      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -11.17%; Precio bajo MA20; RSI débil; MACD sin confirmar",
       "Score calidad": 0.0
     },
     {
@@ -7672,13 +7667,13 @@
       "Confirmacion": "BAJA",
       "Mercado": "DÉBIL",
       "Contexto sector": "NO ACOMPAÑA",
-      "Drivers sector": "XLE -10.28% · CL=F -10.22%",
+      "Drivers sector": "XLE -10.28% · CL=F -11.17%",
       "Riesgo": "MEDIO",
       "Hot Score": "",
       "Senal": "NO COMPRAR",
       "Senal Bot": "SELL / EVITAR",
       "Razones": "",
-      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -10.22%; Precio bajo MA20; Tendencia larga débil; MACD sin confirmar",
+      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -11.17%; Precio bajo MA20; Tendencia larga débil; MACD sin confirmar",
       "Score calidad": 0.0
     },
     {
@@ -7786,7 +7781,7 @@
       "Momentum 20D": -18.69,
       "Momentum 60D": -25.41,
       "Fuerza relativa": -11.62,
-      "Volumen relativo": 0.6,
+      "Volumen relativo": 0.61,
       "ATR": 15.58,
       "ATR %": 4.82,
       "Entrada min": 317.75,
@@ -7864,13 +7859,13 @@
       "Confirmacion": "BAJA",
       "Mercado": "DÉBIL",
       "Contexto sector": "NO ACOMPAÑA",
-      "Drivers sector": "XLE -10.28% · CL=F -10.22%",
+      "Drivers sector": "XLE -10.28% · CL=F -11.17%",
       "Riesgo": "MEDIO",
       "Hot Score": "",
       "Senal": "NO COMPRAR",
       "Senal Bot": "SELL / EVITAR",
       "Razones": "",
-      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -10.22%; Precio bajo MA20; Tendencia larga débil; RSI débil",
+      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -11.17%; Precio bajo MA20; Tendencia larga débil; RSI débil",
       "Score calidad": 0.0
     },
     {
@@ -7992,13 +7987,13 @@
       "Confirmacion": "BAJA",
       "Mercado": "DÉBIL",
       "Contexto sector": "NO ACOMPAÑA",
-      "Drivers sector": "XLE -10.28% · CL=F -10.22%",
+      "Drivers sector": "XLE -10.28% · CL=F -11.17%",
       "Riesgo": "MEDIO",
       "Hot Score": "",
       "Senal": "NO COMPRAR",
       "Senal Bot": "SELL / EVITAR",
       "Razones": "",
-      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -10.22%; Precio bajo MA20; Tendencia larga débil; MACD sin confirmar",
+      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -11.17%; Precio bajo MA20; Tendencia larga débil; MACD sin confirmar",
       "Score calidad": 0.0
     },
     {
@@ -8024,13 +8019,13 @@
       "Confirmacion": "BAJA",
       "Mercado": "DÉBIL",
       "Contexto sector": "NO ACOMPAÑA",
-      "Drivers sector": "XLE -10.28% · CL=F -10.22%",
+      "Drivers sector": "XLE -10.28% · CL=F -11.17%",
       "Riesgo": "MEDIO",
       "Hot Score": "",
       "Senal": "NO COMPRAR",
       "Senal Bot": "SELL / EVITAR",
       "Razones": "MACD positivo",
-      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -10.22%; Precio bajo MA20; Tendencia larga débil; Volumen bajo",
+      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -11.17%; Precio bajo MA20; Tendencia larga débil; Volumen bajo",
       "Score calidad": 0.0
     },
     {
@@ -8074,7 +8069,7 @@
       "Momentum 20D": -23.97,
       "Momentum 60D": -44.29,
       "Fuerza relativa": -16.9,
-      "Volumen relativo": 0.63,
+      "Volumen relativo": 0.64,
       "ATR": 8.42,
       "ATR %": 6.81,
       "Entrada min": 120.67,
@@ -8138,7 +8133,7 @@
       "Momentum 20D": -25.82,
       "Momentum 60D": -51.25,
       "Fuerza relativa": -18.75,
-      "Volumen relativo": 0.65,
+      "Volumen relativo": 0.66,
       "ATR": 7.57,
       "ATR %": 7.99,
       "Entrada min": 92.04,
@@ -8152,13 +8147,13 @@
       "Confirmacion": "BAJA",
       "Mercado": "DÉBIL",
       "Contexto sector": "NO ACOMPAÑA",
-      "Drivers sector": "BTC-USD -25.21% · ETH-USD -18.35%",
+      "Drivers sector": "BTC-USD -26.0% · ETH-USD -17.02%",
       "Riesgo": "MEDIO",
       "Hot Score": "",
       "Senal": "NO COMPRAR",
       "Senal Bot": "SELL / EVITAR",
       "Razones": "MACD positivo",
-      "Alertas": "Mercado débil; Sector no acompaña: BTC-USD -25.21% · ETH-USD -18.35%; Precio bajo MA20; Tendencia larga débil; Volumen bajo",
+      "Alertas": "Mercado débil; Sector no acompaña: BTC-USD -26.0% · ETH-USD -17.02%; Precio bajo MA20; Tendencia larga débil; Volumen bajo",
       "Score calidad": 0.0
     },
     {
@@ -8618,7 +8613,7 @@
       "Momentum 20D": 3.74,
       "Momentum 60D": -36.68,
       "Fuerza relativa": 10.81,
-      "Volumen relativo": 0.78,
+      "Volumen relativo": 0.79,
       "ATR": 1.0,
       "ATR %": 10.05,
       "Entrada min": 9.63,
@@ -8639,7 +8634,7 @@
       "Senal Bot": "SELL / EVITAR",
       "Razones": "Precio sobre MA20; RSI saludable; MACD positivo; Fuerte vs QQQ",
       "Alertas": "Mercado débil; Sector no acompaña: QQQ -7.07% · ARKK -7.83% · SPY -7.55%; Tendencia larga débil; Momentum negativo; Volatilidad muy alta",
-      "Score calidad": 11.9
+      "Score calidad": 12.0
     },
     {
       "Accion": "IONQ",
@@ -8746,7 +8741,7 @@
       "Momentum 20D": -13.33,
       "Momentum 60D": -47.36,
       "Fuerza relativa": -6.26,
-      "Volumen relativo": 0.79,
+      "Volumen relativo": 0.8,
       "ATR": 26.94,
       "ATR %": 9.02,
       "Entrada min": 289.18,
@@ -8792,13 +8787,13 @@
       "Confirmacion": "BAJA",
       "Mercado": "DÉBIL",
       "Contexto sector": "NO ACOMPAÑA",
-      "Drivers sector": "BTC-USD -25.21% · ETH-USD -18.35%",
+      "Drivers sector": "BTC-USD -26.0% · ETH-USD -17.02%",
       "Riesgo": "ALTO",
       "Hot Score": "",
       "Senal": "NO COMPRAR",
       "Senal Bot": "SELL / EVITAR",
       "Razones": "MA20 sobre MA50",
-      "Alertas": "Mercado débil; Sector no acompaña: BTC-USD -25.21% · ETH-USD -18.35%; Precio bajo MA20; Tendencia larga débil; MACD sin confirmar",
+      "Alertas": "Mercado débil; Sector no acompaña: BTC-USD -26.0% · ETH-USD -17.02%; Precio bajo MA20; Tendencia larga débil; MACD sin confirmar",
       "Score calidad": 0.0
     },
     {
@@ -8810,7 +8805,7 @@
       "Momentum 20D": -7.99,
       "Momentum 60D": -33.5,
       "Fuerza relativa": -0.92,
-      "Volumen relativo": 0.6,
+      "Volumen relativo": 0.61,
       "ATR": 17.93,
       "ATR %": 10.15,
       "Entrada min": 170.38,
@@ -8824,13 +8819,13 @@
       "Confirmacion": "MEDIA",
       "Mercado": "DÉBIL",
       "Contexto sector": "NO ACOMPAÑA",
-      "Drivers sector": "XLE -10.28% · CL=F -10.22%",
+      "Drivers sector": "XLE -10.28% · CL=F -11.17%",
       "Riesgo": "ALTO",
       "Hot Score": "",
       "Senal": "NO COMPRAR",
       "Senal Bot": "SELL / EVITAR",
       "Razones": "RSI saludable",
-      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -10.22%; Precio bajo MA20; Tendencia larga débil; MACD sin confirmar",
+      "Alertas": "Mercado débil; Sector no acompaña: XLE -10.28% · CL=F -11.17%; Precio bajo MA20; Tendencia larga débil; MACD sin confirmar",
       "Score calidad": 0.0
     },
     {
@@ -8920,13 +8915,13 @@
       "Confirmacion": "BAJA",
       "Mercado": "DÉBIL",
       "Contexto sector": "NO ACOMPAÑA",
-      "Drivers sector": "BTC-USD -25.21% · ETH-USD -18.35%",
+      "Drivers sector": "BTC-USD -26.0% · ETH-USD -17.02%",
       "Riesgo": "ALTO",
       "Hot Score": "",
       "Senal": "NO COMPRAR",
       "Senal Bot": "SELL / EVITAR",
       "Razones": "",
-      "Alertas": "Mercado débil; Sector no acompaña: BTC-USD -25.21% · ETH-USD -18.35%; Precio bajo MA20; Tendencia larga débil; RSI débil",
+      "Alertas": "Mercado débil; Sector no acompaña: BTC-USD -26.0% · ETH-USD -17.02%; Precio bajo MA20; Tendencia larga débil; RSI débil",
       "Score calidad": 0.0
     },
     {
@@ -8938,7 +8933,7 @@
       "Momentum 20D": -47.1,
       "Momentum 60D": -61.64,
       "Fuerza relativa": -40.03,
-      "Volumen relativo": 0.65,
+      "Volumen relativo": 0.66,
       "ATR": 6.58,
       "ATR %": 11.14,
       "Entrada min": 56.75,
@@ -8952,13 +8947,13 @@
       "Confirmacion": "BAJA",
       "Mercado": "DÉBIL",
       "Contexto sector": "NO ACOMPAÑA",
-      "Drivers sector": "BTC-USD -25.21% · ETH-USD -18.35%",
+      "Drivers sector": "BTC-USD -26.0% · ETH-USD -17.02%",
       "Riesgo": "ALTO",
       "Hot Score": "",
       "Senal": "NO COMPRAR",
       "Senal Bot": "SELL / EVITAR",
       "Razones": "MACD positivo; MACD mejorando",
-      "Alertas": "Mercado débil; Sector no acompaña: BTC-USD -25.21% · ETH-USD -18.35%; Precio bajo MA20; Tendencia larga débil; RSI débil",
+      "Alertas": "Mercado débil; Sector no acompaña: BTC-USD -26.0% · ETH-USD -17.02%; Precio bajo MA20; Tendencia larga débil; RSI débil",
       "Score calidad": 0.0
     },
     {
@@ -8995,7 +8990,7 @@
     }
   ],
   "paper_trading": {
-    "updated": "15-12-2026 05:24 AM Colombia",
+    "updated": "16-12-2026 01:12 AM Colombia",
     "version": "V4.4.4",
     "engine": "PAPER_TRADING_ENGINE",
     "mode": "PAPER_ONLY_NO_REAL_ORDERS",
@@ -9022,22 +9017,22 @@
           "ticker": "BTC-USD",
           "estado": "DÉBIL",
           "score": -6,
-          "mom20": -25.21,
-          "mom5": -3.66
+          "mom20": -26.0,
+          "mom5": -4.69
         },
         "CL=F": {
           "ticker": "CL=F",
           "estado": "DÉBIL",
           "score": -6,
-          "mom20": -10.22,
-          "mom5": -6.48
+          "mom20": -11.17,
+          "mom5": -6.84
         },
         "ETH-USD": {
           "ticker": "ETH-USD",
           "estado": "DÉBIL",
           "score": -6,
-          "mom20": -18.35,
-          "mom5": -4.67
+          "mom20": -17.02,
+          "mom5": -3.11
         },
         "QQQ": {
           "ticker": "QQQ",
@@ -9082,8 +9077,8 @@
         "energia": {
           "estado": "NO ACOMPAÑA",
           "score": -8,
-          "mom20_prom": -10.25,
-          "detalle": "XLE -10.28% · CL=F -10.22%",
+          "mom20_prom": -10.72,
+          "detalle": "XLE -10.28% · CL=F -11.17%",
           "drivers": [
             "XLE",
             "CL=F"
@@ -9092,8 +9087,8 @@
         "cripto": {
           "estado": "NO ACOMPAÑA",
           "score": -8,
-          "mom20_prom": -21.78,
-          "detalle": "BTC-USD -25.21% · ETH-USD -18.35%",
+          "mom20_prom": -21.51,
+          "detalle": "BTC-USD -26.0% · ETH-USD -17.02%",
           "drivers": [
             "BTC-USD",
             "ETH-USD"
@@ -9148,7 +9143,7 @@
     "backtest_operaciones": 300
   },
   "historial": {
-    "actualizado": "15-12-2026 05:24 AM Colombia",
+    "actualizado": "16-12-2026 01:12 AM Colombia",
     "resumen": {
       "total_operaciones": 300,
       "abiertas": 0,
@@ -12171,7 +12166,7 @@
           "ultima_accion_cerrada": "IWM"
         },
         {
-          "fecha": "2026-12-15",
+          "fecha": "2026-12-16",
           "capital_cerrado_usd": 5834.3,
           "capital_total_estimado_usd": 5834.3,
           "ganancia_total_estimada_usd": 834.3,
