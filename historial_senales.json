@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "16-12-2026 04:28 PM Colombia",
+  "actualizado": "16-12-2026 08:53 PM Colombia",
   "operaciones": [
     {
       "id": "2026-06-18-VOO",
@@ -17363,12 +17363,12 @@
     "benchmark": {
       "fecha_inicio": "2026-05-18",
       "bot_rentabilidad_neta_pct": 16.69,
-      "spy_rentabilidad_pct": -5.28,
-      "qqq_rentabilidad_pct": -9.29,
-      "bot_vs_spy_alpha_pct": 21.97,
-      "bot_vs_qqq_alpha_pct": 25.98,
-      "capital_si_spy_usd": 4736.0,
-      "capital_si_qqq_usd": 4535.5
+      "spy_rentabilidad_pct": -6.31,
+      "qqq_rentabilidad_pct": -11.05,
+      "bot_vs_spy_alpha_pct": 23.0,
+      "bot_vs_qqq_alpha_pct": 27.74,
+      "capital_si_spy_usd": 4684.5,
+      "capital_si_qqq_usd": 4447.5
     },
     "rendimiento_por_sector": [
       {
