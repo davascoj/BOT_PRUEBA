@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-17T18:08:47Z",
+  "updated": "2026-12-17T22:00:52Z",
   "version": "V4.8",
   "status": "BLOQUEADO",
-  "headline": "BOT-ARQ en modo BLOQUEADO. Mercado NEUTRO.",
+  "headline": "BOT-ARQ en modo BLOQUEADO. Mercado NEUTRO +.",
   "summary": {
-    "mercado": "NEUTRO",
+    "mercado": "NEUTRO +",
     "estado_operativo": "BLOQUEADO",
     "capital_total_estimado_usd": 5834.3,
     "ganancia_total_estimada_usd": 834.3,
@@ -18,59 +18,59 @@
   },
   "top_opportunities": [
     {
+      "ticker": "IBKR",
+      "sector": "Trading",
+      "senal_bot": "BUY STRONG",
+      "score": 94.5,
+      "riesgo": "BAJO",
+      "rr": 1.63,
+      "precio": 80.27,
+      "objetivo": 86.8
+    },
+    {
+      "ticker": "XLC",
+      "sector": "ETF Comunicaciones",
+      "senal_bot": "BUY STRONG",
+      "score": 93.2,
+      "riesgo": "BAJO",
+      "rr": 1.63,
+      "precio": 111.12,
+      "objetivo": 116.25
+    },
+    {
+      "ticker": "ROBO",
+      "sector": "ETF Robótica",
+      "senal_bot": "BUY STRONG",
+      "score": 92.6,
+      "riesgo": "MEDIO",
+      "rr": 1.63,
+      "precio": 70.75,
+      "objetivo": 74.55
+    },
+    {
       "ticker": "IBB",
       "sector": "ETF Biotech",
       "senal_bot": "BUY",
-      "score": 78.0,
+      "score": 86.5,
       "riesgo": "BAJO",
       "rr": 1.63,
-      "precio": 223.36,
-      "objetivo": 233.25
+      "precio": 221.78,
+      "objetivo": 231.67
     },
     {
       "ticker": "XBI",
       "sector": "ETF Biotech",
       "senal_bot": "BUY",
-      "score": 77.5,
+      "score": 85.9,
       "riesgo": "BAJO",
       "rr": 1.63,
-      "precio": 161.37,
-      "objetivo": 169.83
-    },
-    {
-      "ticker": "NET",
-      "sector": "Tecnología",
-      "senal_bot": "BUY",
-      "score": 75.7,
-      "riesgo": "MEDIO",
-      "rr": 1.63,
-      "precio": 361.65,
-      "objetivo": 423.92
-    },
-    {
-      "ticker": "DT",
-      "sector": "Software",
-      "senal_bot": "BUY",
-      "score": 75.1,
-      "riesgo": "MEDIO",
-      "rr": 1.63,
-      "precio": 50.07,
-      "objetivo": 54.93
-    },
-    {
-      "ticker": "META",
-      "sector": "Tecnología",
-      "senal_bot": "BUY",
-      "score": 74.7,
-      "riesgo": "MEDIO",
-      "rr": 1.63,
-      "precio": 708.4,
-      "objetivo": 766.16
+      "precio": 160.52,
+      "objetivo": 168.98
     }
   ],
   "open_positions": [],
   "alerts": [
-    "Estado operativo BLOQUEADO: Volumen relativo bajo",
+    "Estado operativo BLOQUEADO: Bloqueo operativo por drawdown máximo: 27.55%",
     "1 tickers omitidos por fallos de datos.",
     "Diagnóstico general marca riesgo ALTO.",
     "Reglas operativas V4.4 en estado BLOQUEADO."
