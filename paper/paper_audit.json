@@ -1,5 +1,5 @@
 {
-  "updated": "18-12-2026 04:22 PM Colombia",
+  "updated": "18-12-2026 07:41 PM Colombia",
   "version": "V4.4.4",
   "mode": "AUDITORIA_BLOQUEOS_EXISTENTES",
   "summary": {
@@ -16,14 +16,14 @@
   "block_reasons": [
     {
       "reason": "Bloqueo operativo por drawdown máximo: 27.55%",
-      "count": 45
-    },
-    {
-      "reason": "Volumen relativo bajo",
-      "count": 3
+      "count": 46
     },
     {
       "reason": "Confirmación baja",
+      "count": 2
+    },
+    {
+      "reason": "Volumen relativo bajo",
       "count": 2
     }
   ],
@@ -68,7 +68,7 @@
       "reason": "Bloqueo operativo por drawdown máximo: 27.55%",
       "risk": "BAJO",
       "rr": 1.63,
-      "score": 93.7,
+      "score": 93.8,
       "price": 677.9,
       "exposure_pct": 0.0,
       "open_risk_pct": 0.0,
@@ -100,7 +100,7 @@
       "reason": "Bloqueo operativo por drawdown máximo: 27.55%",
       "risk": "BAJO",
       "rr": 1.63,
-      "score": 92.3,
+      "score": 92.4,
       "price": 44.3,
       "exposure_pct": 0.0,
       "open_risk_pct": 0.0,
@@ -132,7 +132,7 @@
       "reason": "Bloqueo operativo por drawdown máximo: 27.55%",
       "risk": "MEDIO",
       "rr": 1.63,
-      "score": 93.1,
+      "score": 93.2,
       "price": 712.46,
       "exposure_pct": 0.0,
       "open_risk_pct": 0.0,
@@ -180,7 +180,7 @@
       "reason": "Bloqueo operativo por drawdown máximo: 27.55%",
       "risk": "MEDIO",
       "rr": 1.64,
-      "score": 92.0,
+      "score": 92.1,
       "price": 17.97,
       "exposure_pct": 0.0,
       "open_risk_pct": 0.0,
@@ -260,7 +260,7 @@
       "reason": "Bloqueo operativo por drawdown máximo: 27.55%",
       "risk": "BAJO",
       "rr": 1.63,
-      "score": 84.7,
+      "score": 85.5,
       "price": 15.5,
       "exposure_pct": 0.0,
       "open_risk_pct": 0.0,
@@ -270,6 +270,22 @@
     },
     {
       "id": "BLOCK-16",
+      "date": "2026-12-18",
+      "ticker": "HPQ",
+      "signal": "BUY",
+      "reason": "Bloqueo operativo por drawdown máximo: 27.55%",
+      "risk": "BAJO",
+      "rr": 1.63,
+      "score": 84.3,
+      "price": 29.85,
+      "exposure_pct": 0.0,
+      "open_risk_pct": 0.0,
+      "drawdown_pct": 27.55,
+      "operational_rule": true,
+      "decision": "BLOCKED_BY_OPERATIONAL_RULE"
+    },
+    {
+      "id": "BLOCK-17",
       "date": "2026-12-18",
       "ticker": "GEN",
       "signal": "BUY",
@@ -285,7 +301,7 @@
       "decision": "BLOCKED_BY_OPERATIONAL_RULE"
     },
     {
-      "id": "BLOCK-17",
+      "id": "BLOCK-18",
       "date": "2026-12-18",
       "ticker": "VEEV",
       "signal": "BUY",
@@ -301,22 +317,6 @@
       "decision": "BLOCKED_BY_OPERATIONAL_RULE"
     },
     {
-      "id": "BLOCK-18",
-      "date": "2026-12-18",
-      "ticker": "HPQ",
-      "signal": "BUY",
-      "reason": "Bloqueo operativo por drawdown máximo: 27.55%",
-      "risk": "BAJO",
-      "rr": 1.63,
-      "score": 81.8,
-      "price": 29.85,
-      "exposure_pct": 0.0,
-      "open_risk_pct": 0.0,
-      "drawdown_pct": 27.55,
-      "operational_rule": true,
-      "decision": "BLOCKED_BY_OPERATIONAL_RULE"
-    },
-    {
       "id": "BLOCK-19",
       "date": "2026-12-18",
       "ticker": "GOOGL",
@@ -324,7 +324,7 @@
       "reason": "Bloqueo operativo por drawdown máximo: 27.55%",
       "risk": "BAJO",
       "rr": 1.63,
-      "score": 80.8,
+      "score": 80.9,
       "price": 282.49,
       "exposure_pct": 0.0,
       "open_risk_pct": 0.0,
@@ -436,7 +436,7 @@
       "reason": "Bloqueo operativo por drawdown máximo: 27.55%",
       "risk": "BAJO",
       "rr": 1.64,
-      "score": 87.6,
+      "score": 87.8,
       "price": 12.57,
       "exposure_pct": 0.0,
       "open_risk_pct": 0.0,
@@ -479,13 +479,13 @@
     {
       "id": "BLOCK-29",
       "date": "2026-12-18",
-      "ticker": "XBI",
+      "ticker": "EMR",
       "signal": "BUY",
       "reason": "Bloqueo operativo por drawdown máximo: 27.55%",
       "risk": "BAJO",
       "rr": 1.63,
-      "score": 84.3,
-      "price": 158.43,
+      "score": 84.5,
+      "price": 162.52,
       "exposure_pct": 0.0,
       "open_risk_pct": 0.0,
       "drawdown_pct": 27.55,
@@ -495,13 +495,13 @@
     {
       "id": "BLOCK-30",
       "date": "2026-12-18",
-      "ticker": "XLC",
+      "ticker": "XBI",
       "signal": "BUY",
       "reason": "Bloqueo operativo por drawdown máximo: 27.55%",
       "risk": "BAJO",
       "rr": 1.63,
-      "score": 84.0,
-      "price": 114.01,
+      "score": 84.4,
+      "price": 158.43,
       "exposure_pct": 0.0,
       "open_risk_pct": 0.0,
       "drawdown_pct": 27.55,
@@ -510,6 +510,54 @@
     },
     {
       "id": "BLOCK-31",
+      "date": "2026-12-18",
+      "ticker": "XLC",
+      "signal": "BUY",
+      "reason": "Bloqueo operativo por drawdown máximo: 27.55%",
+      "risk": "BAJO",
+      "rr": 1.63,
+      "score": 84.0,
+      "price": 113.99,
+      "exposure_pct": 0.0,
+      "open_risk_pct": 0.0,
+      "drawdown_pct": 27.55,
+      "operational_rule": true,
+      "decision": "BLOCKED_BY_OPERATIONAL_RULE"
+    },
+    {
+      "id": "BLOCK-32",
+      "date": "2026-12-18",
+      "ticker": "DHR",
+      "signal": "BUY",
+      "reason": "Bloqueo operativo por drawdown máximo: 27.55%",
+      "risk": "BAJO",
+      "rr": 1.63,
+      "score": 83.9,
+      "price": 233.17,
+      "exposure_pct": 0.0,
+      "open_risk_pct": 0.0,
+      "drawdown_pct": 27.55,
+      "operational_rule": true,
+      "decision": "BLOCKED_BY_OPERATIONAL_RULE"
+    },
+    {
+      "id": "BLOCK-33",
+      "date": "2026-12-18",
+      "ticker": "ROK",
+      "signal": "BUY",
+      "reason": "Bloqueo operativo por drawdown máximo: 27.55%",
+      "risk": "BAJO",
+      "rr": 1.63,
+      "score": 83.6,
+      "price": 398.15,
+      "exposure_pct": 0.0,
+      "open_risk_pct": 0.0,
+      "drawdown_pct": 27.55,
+      "operational_rule": true,
+      "decision": "BLOCKED_BY_OPERATIONAL_RULE"
+    },
+    {
+      "id": "BLOCK-34",
       "date": "2026-12-18",
       "ticker": "BSX",
       "signal": "BUY",
@@ -525,15 +573,15 @@
       "decision": "BLOCKED_BY_OPERATIONAL_RULE"
     },
     {
-      "id": "BLOCK-32",
+      "id": "BLOCK-35",
       "date": "2026-12-18",
-      "ticker": "EMR",
+      "ticker": "DIS",
       "signal": "BUY",
       "reason": "Bloqueo operativo por drawdown máximo: 27.55%",
       "risk": "BAJO",
       "rr": 1.63,
-      "score": 83.5,
-      "price": 162.52,
+      "score": 83.2,
+      "price": 129.12,
       "exposure_pct": 0.0,
       "open_risk_pct": 0.0,
       "drawdown_pct": 27.55,
@@ -541,23 +589,7 @@
       "decision": "BLOCKED_BY_OPERATIONAL_RULE"
     },
     {
-      "id": "BLOCK-33",
-      "date": "2026-12-18",
-      "ticker": "DHR",
-      "signal": "BUY",
-      "reason": "Bloqueo operativo por drawdown máximo: 27.55%",
-      "risk": "BAJO",
-      "rr": 1.63,
-      "score": 83.5,
-      "price": 233.17,
-      "exposure_pct": 0.0,
-      "open_risk_pct": 0.0,
-      "drawdown_pct": 27.55,
-      "operational_rule": true,
-      "decision": "BLOCKED_BY_OPERATIONAL_RULE"
-    },
-    {
-      "id": "BLOCK-34",
+      "id": "BLOCK-36",
       "date": "2026-12-18",
       "ticker": "ISRG",
       "signal": "BUY",
@@ -573,23 +605,7 @@
       "decision": "BLOCKED_BY_OPERATIONAL_RULE"
     },
     {
-      "id": "BLOCK-35",
-      "date": "2026-12-18",
-      "ticker": "ROK",
-      "signal": "BUY",
-      "reason": "Bloqueo operativo por drawdown máximo: 27.55%",
-      "risk": "BAJO",
-      "rr": 1.63,
-      "score": 82.9,
-      "price": 398.15,
-      "exposure_pct": 0.0,
-      "open_risk_pct": 0.0,
-      "drawdown_pct": 27.55,
-      "operational_rule": true,
-      "decision": "BLOCKED_BY_OPERATIONAL_RULE"
-    },
-    {
-      "id": "BLOCK-36",
+      "id": "BLOCK-37",
       "date": "2026-12-18",
       "ticker": "RCL",
       "signal": "BUY",
@@ -605,22 +621,6 @@
       "decision": "BLOCKED_BY_OPERATIONAL_RULE"
     },
     {
-      "id": "BLOCK-37",
-      "date": "2026-12-18",
-      "ticker": "DIS",
-      "signal": "BUY",
-      "reason": "Bloqueo operativo por drawdown máximo: 27.55%",
-      "risk": "BAJO",
-      "rr": 1.63,
-      "score": 82.1,
-      "price": 129.12,
-      "exposure_pct": 0.0,
-      "open_risk_pct": 0.0,
-      "drawdown_pct": 27.55,
-      "operational_rule": true,
-      "decision": "BLOCKED_BY_OPERATIONAL_RULE"
-    },
-    {
       "id": "BLOCK-38",
       "date": "2026-12-18",
       "ticker": "URA",
@@ -628,7 +628,7 @@
       "reason": "Bloqueo operativo por drawdown máximo: 27.55%",
       "risk": "BAJO",
       "rr": 1.63,
-      "score": 81.5,
+      "score": 81.6,
       "price": 30.29,
       "exposure_pct": 0.0,
       "open_risk_pct": 0.0,
@@ -638,6 +638,38 @@
     },
     {
       "id": "BLOCK-39",
+      "date": "2026-12-18",
+      "ticker": "SCHW",
+      "signal": "BUY",
+      "reason": "Bloqueo operativo por drawdown máximo: 27.55%",
+      "risk": "BAJO",
+      "rr": 1.63,
+      "score": 81.4,
+      "price": 92.78,
+      "exposure_pct": 0.0,
+      "open_risk_pct": 0.0,
+      "drawdown_pct": 27.55,
+      "operational_rule": true,
+      "decision": "BLOCKED_BY_OPERATIONAL_RULE"
+    },
+    {
+      "id": "BLOCK-40",
+      "date": "2026-12-18",
+      "ticker": "IBB",
+      "signal": "BUY",
+      "reason": "Bloqueo operativo por drawdown máximo: 27.55%",
+      "risk": "BAJO",
+      "rr": 1.63,
+      "score": 81.3,
+      "price": 220.73,
+      "exposure_pct": 0.0,
+      "open_risk_pct": 0.0,
+      "drawdown_pct": 27.55,
+      "operational_rule": true,
+      "decision": "BLOCKED_BY_OPERATIONAL_RULE"
+    },
+    {
+      "id": "BLOCK-41",
       "date": "2026-12-18",
       "ticker": "ETN",
       "signal": "BUY",
@@ -653,7 +685,23 @@
       "decision": "BLOCKED_BY_OPERATIONAL_RULE"
     },
     {
-      "id": "BLOCK-40",
+      "id": "BLOCK-42",
+      "date": "2026-12-18",
+      "ticker": "TJX",
+      "signal": "BUY",
+      "reason": "Bloqueo operativo por drawdown máximo: 27.55%",
+      "risk": "BAJO",
+      "rr": 1.63,
+      "score": 81.1,
+      "price": 140.01,
+      "exposure_pct": 0.0,
+      "open_risk_pct": 0.0,
+      "drawdown_pct": 27.55,
+      "operational_rule": true,
+      "decision": "BLOCKED_BY_OPERATIONAL_RULE"
+    },
+    {
+      "id": "BLOCK-43",
       "date": "2026-12-18",
       "ticker": "BOTZ",
       "signal": "BUY",
@@ -669,7 +717,7 @@
       "decision": "BLOCKED_BY_EXISTING_RULE"
     },
     {
-      "id": "BLOCK-41",
+      "id": "BLOCK-44",
       "date": "2026-12-18",
       "ticker": "ABNB",
       "signal": "BUY",
@@ -685,7 +733,7 @@
       "decision": "BLOCKED_BY_OPERATIONAL_RULE"
     },
     {
-      "id": "BLOCK-42",
+      "id": "BLOCK-45",
       "date": "2026-12-18",
       "ticker": "V",
       "signal": "BUY",
@@ -701,63 +749,15 @@
       "decision": "BLOCKED_BY_OPERATIONAL_RULE"
     },
     {
-      "id": "BLOCK-43",
-      "date": "2026-12-18",
-      "ticker": "SCHW",
-      "signal": "BUY",
-      "reason": "Bloqueo operativo por drawdown máximo: 27.55%",
-      "risk": "BAJO",
-      "rr": 1.63,
-      "score": 80.4,
-      "price": 92.78,
-      "exposure_pct": 0.0,
-      "open_risk_pct": 0.0,
-      "drawdown_pct": 27.55,
-      "operational_rule": true,
-      "decision": "BLOCKED_BY_OPERATIONAL_RULE"
-    },
-    {
-      "id": "BLOCK-44",
-      "date": "2026-12-18",
-      "ticker": "IBB",
-      "signal": "BUY",
-      "reason": "Volumen relativo bajo",
-      "risk": "BAJO",
-      "rr": 1.63,
-      "score": 80.1,
-      "price": 220.73,
-      "exposure_pct": 0.0,
-      "open_risk_pct": 0.0,
-      "drawdown_pct": 27.55,
-      "operational_rule": false,
-      "decision": "BLOCKED_BY_EXISTING_RULE"
-    },
-    {
-      "id": "BLOCK-45",
+      "id": "BLOCK-46",
       "date": "2026-12-18",
       "ticker": "SPY",
       "signal": "BUY",
       "reason": "Bloqueo operativo por drawdown máximo: 27.55%",
       "risk": "BAJO",
       "rr": 1.63,
-      "score": 80.1,
+      "score": 80.4,
       "price": 727.39,
-      "exposure_pct": 0.0,
-      "open_risk_pct": 0.0,
-      "drawdown_pct": 27.55,
-      "operational_rule": true,
-      "decision": "BLOCKED_BY_OPERATIONAL_RULE"
-    },
-    {
-      "id": "BLOCK-46",
-      "date": "2026-12-18",
-      "ticker": "TJX",
-      "signal": "BUY",
-      "reason": "Bloqueo operativo por drawdown máximo: 27.55%",
-      "risk": "BAJO",
-      "rr": 1.63,
-      "score": 80.1,
-      "price": 140.01,
       "exposure_pct": 0.0,
       "open_risk_pct": 0.0,
       "drawdown_pct": 27.55,
@@ -853,7 +853,7 @@
     {
       "ticker": "QQQ",
       "signal": "BUY STRONG",
-      "score": 93.7,
+      "score": 93.8,
       "risk": "BAJO",
       "already_open": false,
       "entry": "672.46 - 680.23",
@@ -873,7 +873,7 @@
     {
       "ticker": "XLRE",
       "signal": "BUY STRONG",
-      "score": 92.3,
+      "score": 92.4,
       "risk": "BAJO",
       "already_open": false,
       "entry": "44.09 - 44.39",
@@ -893,7 +893,7 @@
     {
       "ticker": "META",
       "signal": "BUY STRONG",
-      "score": 93.1,
+      "score": 93.2,
       "risk": "MEDIO",
       "already_open": false,
       "entry": "703.46 - 716.32",
@@ -923,7 +923,7 @@
     {
       "ticker": "UPST",
       "signal": "BUY STRONG",
-      "score": 92.0,
+      "score": 92.1,
       "risk": "MEDIO",
       "already_open": false,
       "entry": "17.67 - 18.1",
@@ -973,12 +973,22 @@
     {
       "ticker": "TTD",
       "signal": "BUY",
-      "score": 84.7,
+      "score": 85.5,
       "risk": "BAJO",
       "already_open": false,
       "entry": "15.2 - 15.63",
       "stop": 14.36,
       "target": 17.36
+    },
+    {
+      "ticker": "HPQ",
+      "signal": "BUY",
+      "score": 84.3,
+      "risk": "BAJO",
+      "already_open": false,
+      "entry": "29.4 - 30.04",
+      "stop": 28.11,
+      "target": 32.69
     },
     {
       "ticker": "GEN",
@@ -1001,19 +1011,9 @@
       "target": 292.67
     },
     {
-      "ticker": "HPQ",
-      "signal": "BUY",
-      "score": 81.8,
-      "risk": "BAJO",
-      "already_open": false,
-      "entry": "29.4 - 30.04",
-      "stop": 28.11,
-      "target": 32.69
-    },
-    {
       "ticker": "GOOGL",
       "signal": "BUY",
-      "score": 80.8,
+      "score": 80.9,
       "risk": "BAJO",
       "already_open": false,
       "entry": "279.51 - 283.77",
@@ -1083,7 +1083,7 @@
     {
       "ticker": "RIVN",
       "signal": "BUY",
-      "score": 87.6,
+      "score": 87.8,
       "risk": "BAJO",
       "already_open": false,
       "entry": "12.34 - 12.67",
@@ -1111,9 +1111,19 @@
       "target": 500.03
     },
     {
+      "ticker": "EMR",
+      "signal": "BUY",
+      "score": 84.5,
+      "risk": "BAJO",
+      "already_open": false,
+      "entry": "160.84 - 163.24",
+      "stop": 156.04,
+      "target": 173.09
+    },
+    {
       "ticker": "XBI",
       "signal": "BUY",
-      "score": 84.3,
+      "score": 84.4,
       "risk": "BAJO",
       "already_open": false,
       "entry": "157.13 - 158.99",
@@ -1126,9 +1136,29 @@
       "score": 84.0,
       "risk": "BAJO",
       "already_open": false,
-      "entry": "113.18 - 114.37",
-      "stop": 110.8,
-      "target": 119.24
+      "entry": "113.16 - 114.35",
+      "stop": 110.78,
+      "target": 119.22
+    },
+    {
+      "ticker": "DHR",
+      "signal": "BUY",
+      "score": 83.9,
+      "risk": "BAJO",
+      "already_open": false,
+      "entry": "231.15 - 234.04",
+      "stop": 225.37,
+      "target": 245.88
+    },
+    {
+      "ticker": "ROK",
+      "signal": "BUY",
+      "score": 83.6,
+      "risk": "BAJO",
+      "already_open": false,
+      "entry": "394.31 - 399.8",
+      "stop": 383.33,
+      "target": 422.3
     },
     {
       "ticker": "BSX",
@@ -1141,24 +1171,14 @@
       "target": 48.19
     },
     {
-      "ticker": "EMR",
+      "ticker": "DIS",
       "signal": "BUY",
-      "score": 83.5,
+      "score": 83.2,
       "risk": "BAJO",
       "already_open": false,
-      "entry": "160.84 - 163.24",
-      "stop": 156.04,
-      "target": 173.09
-    },
-    {
-      "ticker": "DHR",
-      "signal": "BUY",
-      "score": 83.5,
-      "risk": "BAJO",
-      "already_open": false,
-      "entry": "231.15 - 234.04",
-      "stop": 225.37,
-      "target": 245.88
+      "entry": "128.19 - 129.52",
+      "stop": 125.54,
+      "target": 134.95
     },
     {
       "ticker": "ISRG",
@@ -1171,16 +1191,6 @@
       "target": 446.14
     },
     {
-      "ticker": "ROK",
-      "signal": "BUY",
-      "score": 82.9,
-      "risk": "BAJO",
-      "already_open": false,
-      "entry": "394.31 - 399.8",
-      "stop": 383.34,
-      "target": 422.28
-    },
-    {
       "ticker": "RCL",
       "signal": "BUY",
       "score": 82.4,
@@ -1191,24 +1201,34 @@
       "target": 350.22
     },
     {
-      "ticker": "DIS",
-      "signal": "BUY",
-      "score": 82.1,
-      "risk": "BAJO",
-      "already_open": false,
-      "entry": "128.19 - 129.52",
-      "stop": 125.54,
-      "target": 134.95
-    },
-    {
       "ticker": "URA",
       "signal": "BUY",
-      "score": 81.5,
+      "score": 81.6,
       "risk": "BAJO",
       "already_open": false,
       "entry": "29.95 - 30.43",
       "stop": 28.99,
       "target": 32.41
+    },
+    {
+      "ticker": "SCHW",
+      "signal": "BUY",
+      "score": 81.4,
+      "risk": "BAJO",
+      "already_open": false,
+      "entry": "91.93 - 93.14",
+      "stop": 89.52,
+      "target": 98.09
+    },
+    {
+      "ticker": "IBB",
+      "signal": "BUY",
+      "score": 81.3,
+      "risk": "BAJO",
+      "already_open": false,
+      "entry": "219.19 - 221.39",
+      "stop": 214.81,
+      "target": 230.38
     },
     {
       "ticker": "ETN",
@@ -1219,6 +1239,16 @@
       "entry": "330.8 - 337.29",
       "stop": 317.82,
       "target": 363.89
+    },
+    {
+      "ticker": "TJX",
+      "signal": "BUY",
+      "score": 81.1,
+      "risk": "BAJO",
+      "already_open": false,
+      "entry": "138.75 - 140.55",
+      "stop": 135.14,
+      "target": 147.95
     },
     {
       "ticker": "BOTZ",
@@ -1251,44 +1281,14 @@
       "target": 445.48
     },
     {
-      "ticker": "SCHW",
-      "signal": "BUY",
-      "score": 80.4,
-      "risk": "BAJO",
-      "already_open": false,
-      "entry": "91.93 - 93.14",
-      "stop": 89.52,
-      "target": 98.09
-    },
-    {
-      "ticker": "IBB",
-      "signal": "BUY",
-      "score": 80.1,
-      "risk": "BAJO",
-      "already_open": false,
-      "entry": "219.19 - 221.39",
-      "stop": 214.81,
-      "target": 230.38
-    },
-    {
       "ticker": "SPY",
       "signal": "BUY",
-      "score": 80.1,
+      "score": 80.4,
       "risk": "BAJO",
       "already_open": false,
       "entry": "723.15 - 729.21",
       "stop": 711.02,
       "target": 754.07
-    },
-    {
-      "ticker": "TJX",
-      "signal": "BUY",
-      "score": 80.1,
-      "risk": "BAJO",
-      "already_open": false,
-      "entry": "138.75 - 140.55",
-      "stop": 135.14,
-      "target": 147.95
     },
     {
       "ticker": "GD",
@@ -1328,7 +1328,7 @@
       "already_open": false,
       "entry": "336.15 - 340.85",
       "stop": 326.75,
-      "target": 360.12
+      "target": 360.11
     },
     {
       "ticker": "SPGI",
@@ -1351,6 +1351,16 @@
       "target": 179.99
     },
     {
+      "ticker": "VOO",
+      "signal": "BUY",
+      "score": 80.6,
+      "risk": "BAJO",
+      "already_open": false,
+      "entry": "666.77 - 672.38",
+      "stop": 655.55,
+      "target": 695.39
+    },
+    {
       "ticker": "RTX",
       "signal": "BUY",
       "score": 80.2,
@@ -1363,7 +1373,7 @@
     {
       "ticker": "URI",
       "signal": "BUY",
-      "score": 79.5,
+      "score": 79.6,
       "risk": "BAJO",
       "already_open": false,
       "entry": "1086.99 - 1110.86",
@@ -1376,19 +1386,9 @@
       "score": 79.4,
       "risk": "BAJO",
       "already_open": false,
-      "entry": "357.77 - 360.73",
-      "stop": 351.87,
-      "target": 372.84
-    },
-    {
-      "ticker": "VOO",
-      "signal": "BUY",
-      "score": 79.1,
-      "risk": "BAJO",
-      "already_open": false,
-      "entry": "666.77 - 672.38",
-      "stop": 655.55,
-      "target": 695.39
+      "entry": "357.73 - 360.69",
+      "stop": 351.83,
+      "target": 372.8
     },
     {
       "ticker": "NEM",
@@ -1431,19 +1431,9 @@
       "target": 871.6
     },
     {
-      "ticker": "MLM",
-      "signal": "BUY",
-      "score": 75.4,
-      "risk": "BAJO",
-      "already_open": false,
-      "entry": "539.54 - 547.68",
-      "stop": 523.24,
-      "target": 581.08
-    },
-    {
       "ticker": "UNH",
       "signal": "BUY",
-      "score": 75.2,
+      "score": 75.6,
       "risk": "BAJO",
       "already_open": false,
       "entry": "343.87 - 348.74",
@@ -1451,9 +1441,19 @@
       "target": 368.7
     },
     {
+      "ticker": "MLM",
+      "signal": "BUY",
+      "score": 75.5,
+      "risk": "BAJO",
+      "already_open": false,
+      "entry": "539.54 - 547.68",
+      "stop": 523.24,
+      "target": 581.08
+    },
+    {
       "ticker": "F",
       "signal": "BUY",
-      "score": 74.4,
+      "score": 74.9,
       "risk": "BAJO",
       "already_open": false,
       "entry": "11.71 - 11.92",
@@ -1513,7 +1513,7 @@
     {
       "ticker": "FCX",
       "signal": "BUY",
-      "score": 74.0,
+      "score": 75.0,
       "risk": "BAJO",
       "already_open": false,
       "entry": "50.23 - 51.17",
@@ -1523,7 +1523,7 @@
     {
       "ticker": "LI",
       "signal": "BUY",
-      "score": 73.2,
+      "score": 73.3,
       "risk": "BAJO",
       "already_open": false,
       "entry": "11.52 - 11.75",
@@ -1583,7 +1583,7 @@
     {
       "ticker": "NXPI",
       "signal": "BUY",
-      "score": 83.3,
+      "score": 84.0,
       "risk": "MEDIO",
       "already_open": false,
       "entry": "268.91 - 275.6",
@@ -1617,8 +1617,8 @@
       "risk": "MEDIO",
       "already_open": false,
       "entry": "50.21 - 51.97",
-      "stop": 46.71,
-      "target": 59.15
+      "stop": 46.7,
+      "target": 59.16
     },
     {
       "ticker": "ADI",
