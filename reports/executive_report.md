@@ -1,6 +1,6 @@
 # BOT-ARQ V4.8 - Reporte Ejecutivo Automatico
 
-**Actualizado:** 2026-12-22T02:45:37Z
+**Actualizado:** 2026-12-22T19:44:00Z
 **Estado:** BLOQUEADO
 **Titular:** BOT-ARQ en modo BLOQUEADO. Mercado NEUTRO +.
 
@@ -15,17 +15,17 @@
 - Backtest profit factor: 1.14
 
 ## Alertas
-- Estado operativo BLOQUEADO: Bloqueo operativo por drawdown máximo: 27.55%
+- Estado operativo BLOQUEADO: Volumen relativo bajo
 - 1 tickers omitidos por fallos de datos.
 - Diagnóstico general marca riesgo ALTO.
 - Reglas operativas V4.4 en estado BLOQUEADO.
 
 ## Top oportunidades
-- GM · BUY STRONG · score 94.8 · R/R 1.63
-- BOTZ · BUY STRONG · score 93.9 · R/R 1.63
-- GE · BUY STRONG · score 93.1 · R/R 1.63
-- XLC · BUY STRONG · score 93.0 · R/R 1.63
-- HMC · BUY STRONG · score 91.0 · R/R 1.64
+- DT · BUY · score 83.7 · R/R 1.63
+- LI · BUY · score 83.6 · R/R 1.62
+- HACK · BUY · score 83.2 · R/R 1.63
+- CHKP · BUY · score 82.8 · R/R 1.63
+- TM · BUY · score 82.7 · R/R 1.63
 
 ## Conclusión
 No abrir nuevas posiciones hasta que bajen riesgo, exposicion o drawdown. Mantener seguimiento de cartera abierta.
