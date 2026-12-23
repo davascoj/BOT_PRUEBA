@@ -1,6 +1,6 @@
 # BOT-ARQ V4.8 - Reporte Ejecutivo Automatico
 
-**Actualizado:** 2026-12-22T23:59:26Z
+**Actualizado:** 2026-12-23T19:24:46Z
 **Estado:** BLOQUEADO
 **Titular:** BOT-ARQ en modo BLOQUEADO. Mercado NEUTRO +.
 
@@ -16,16 +16,15 @@
 
 ## Alertas
 - Estado operativo BLOQUEADO: Volumen relativo bajo
-- 1 tickers omitidos por fallos de datos.
 - Diagnóstico general marca riesgo ALTO.
 - Reglas operativas V4.4 en estado BLOQUEADO.
 
 ## Top oportunidades
-- TM · BUY STRONG · score 94.9 · R/R 1.63
-- NU · BUY · score 86.1 · R/R 1.64
-- CIBR · BUY · score 85.5 · R/R 1.63
-- HMC · BUY · score 84.5 · R/R 1.63
-- TDOC · BUY · score 84.4 · R/R 1.65
+- DIS · BUY · score 84.0 · R/R 1.63
+- NU · BUY · score 83.6 · R/R 1.64
+- LI · BUY · score 83.5 · R/R 1.63
+- CHKP · BUY · score 82.0 · R/R 1.63
+- LMT · BUY · score 81.7 · R/R 1.63
 
 ## Conclusión
 No abrir nuevas posiciones hasta que bajen riesgo, exposicion o drawdown. Mantener seguimiento de cartera abierta.
