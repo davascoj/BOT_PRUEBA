@@ -1,6 +1,6 @@
 # BOT-ARQ V4.8 - Reporte Ejecutivo Automatico
 
-**Actualizado:** 2026-12-23T23:48:31Z
+**Actualizado:** 2026-12-24T19:19:52Z
 **Estado:** BLOQUEADO
 **Titular:** BOT-ARQ en modo BLOQUEADO. Mercado NEUTRO +.
 
@@ -21,11 +21,11 @@
 - Reglas operativas V4.4 en estado BLOQUEADO.
 
 ## Top oportunidades
-- ROBO · BUY STRONG · score 94.7 · R/R 1.63
-- HMC · BUY STRONG · score 91.7 · R/R 1.63
-- VOO · BUY STRONG · score 89.3 · R/R 1.63
-- DIS · BUY · score 85.6 · R/R 1.63
-- NU · BUY · score 85.3 · R/R 1.64
+- ROBO · BUY STRONG · score 96.2 · R/R 1.63
+- IBM · BUY · score 83.3 · R/R 1.63
+- VLO · BUY · score 83.1 · R/R 1.63
+- HACK · BUY · score 83.0 · R/R 1.63
+- HPE · BUY · score 81.7 · R/R 1.63
 
 ## Conclusión
 No abrir nuevas posiciones hasta que bajen riesgo, exposicion o drawdown. Mantener seguimiento de cartera abierta.
