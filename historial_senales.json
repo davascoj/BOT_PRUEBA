@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "24-12-2026 06:31 PM Colombia",
+  "actualizado": "25-12-2026 02:08 PM Colombia",
   "operaciones": [
     {
       "id": "2026-06-18-VOO",
@@ -14343,7 +14343,7 @@
     "promedio_cerradas_pct": 0.72,
     "nuevas_bloqueadas": [
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "ROBO",
         "senal_bot": "BUY STRONG",
         "motivo": "Bloqueo operativo por drawdown máximo: 27.55%",
@@ -14360,7 +14360,7 @@
         "sector": "ETF Robótica"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "IBM",
         "senal_bot": "BUY",
         "motivo": "Volumen relativo bajo",
@@ -14377,13 +14377,13 @@
         "sector": "Tecnología"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "TTD",
         "senal_bot": "BUY",
         "motivo": "Volumen relativo bajo",
-        "rr": 1.62,
+        "rr": 1.63,
         "riesgo": "BAJO",
-        "score": 80.6,
+        "score": 80.7,
         "precio": 15.33,
         "exposicion_abierta_pct": 0.0,
         "riesgo_abierto_pct": 0.0,
@@ -14394,7 +14394,7 @@
         "sector": "Tecnología"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "SNOW",
         "senal_bot": "BUY",
         "motivo": "Volumen relativo bajo",
@@ -14411,7 +14411,7 @@
         "sector": "Tecnología"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "ARKK",
         "senal_bot": "BUY",
         "motivo": "Volumen relativo bajo",
@@ -14428,7 +14428,7 @@
         "sector": "ETF Innovación"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "TSLA",
         "senal_bot": "BUY",
         "motivo": "Volumen relativo bajo",
@@ -14445,7 +14445,7 @@
         "sector": "Autos / Tech"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "GOOGL",
         "senal_bot": "BUY",
         "motivo": "Volumen relativo bajo",
@@ -14462,7 +14462,7 @@
         "sector": "Tecnología"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "UPST",
         "senal_bot": "BUY",
         "motivo": "Volumen relativo bajo",
@@ -14479,7 +14479,7 @@
         "sector": "Fintech IA"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "NXPI",
         "senal_bot": "BUY",
         "motivo": "Volumen relativo bajo",
@@ -14496,7 +14496,7 @@
         "sector": "Chips"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "TXN",
         "senal_bot": "BUY",
         "motivo": "Volumen relativo bajo",
@@ -14513,7 +14513,7 @@
         "sector": "Chips"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "VGT",
         "senal_bot": "BUY",
         "motivo": "Volumen relativo bajo",
@@ -14530,7 +14530,7 @@
         "sector": "ETF Tecnología"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "INTU",
         "senal_bot": "BUY",
         "motivo": "Volumen relativo bajo",
@@ -14547,7 +14547,7 @@
         "sector": "Tecnología"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "VEEV",
         "senal_bot": "BUY",
         "motivo": "Volumen relativo bajo",
@@ -14564,7 +14564,7 @@
         "sector": "Salud / Software"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "XLK",
         "senal_bot": "BUY",
         "motivo": "Volumen relativo bajo",
@@ -14581,7 +14581,7 @@
         "sector": "ETF Tecnología"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "MPWR",
         "senal_bot": "BUY",
         "motivo": "Volumen relativo bajo",
@@ -14598,7 +14598,7 @@
         "sector": "Chips"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "AAPL",
         "senal_bot": "BUY",
         "motivo": "Volumen relativo bajo",
@@ -14615,7 +14615,7 @@
         "sector": "Tecnología"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "DDOG",
         "senal_bot": "BUY",
         "motivo": "Volumen relativo bajo",
@@ -14632,7 +14632,7 @@
         "sector": "Tecnología"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "ON",
         "senal_bot": "BUY",
         "motivo": "Volumen relativo bajo",
@@ -14649,7 +14649,7 @@
         "sector": "Chips"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "ADI",
         "senal_bot": "BUY",
         "motivo": "Volumen relativo bajo",
@@ -14666,7 +14666,7 @@
         "sector": "Chips"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "SOXX",
         "senal_bot": "BUY",
         "motivo": "Volumen relativo bajo",
@@ -14683,7 +14683,7 @@
         "sector": "ETF Chips"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "VLO",
         "senal_bot": "BUY",
         "motivo": "Volumen relativo bajo",
@@ -14700,7 +14700,7 @@
         "sector": "Energía"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "URA",
         "senal_bot": "BUY",
         "motivo": "Volumen relativo bajo",
@@ -14717,7 +14717,7 @@
         "sector": "ETF Uranio"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "CCL",
         "senal_bot": "BUY",
         "motivo": "Volumen relativo bajo",
@@ -14734,7 +14734,7 @@
         "sector": "Cruceros"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "BOTZ",
         "senal_bot": "BUY",
         "motivo": "Volumen relativo bajo",
@@ -14751,7 +14751,7 @@
         "sector": "ETF Robótica"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "CAT",
         "senal_bot": "BUY",
         "motivo": "Volumen relativo bajo",
@@ -14768,7 +14768,7 @@
         "sector": "Industrial"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "VTI",
         "senal_bot": "BUY",
         "motivo": "Bloqueo operativo por drawdown máximo: 27.55%",
@@ -14785,7 +14785,7 @@
         "sector": "ETF Mercado"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "V",
         "senal_bot": "BUY",
         "motivo": "Volumen relativo bajo",
@@ -14802,7 +14802,7 @@
         "sector": "Pagos"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "TDOC",
         "senal_bot": "BUY",
         "motivo": "Volumen relativo bajo",
@@ -14819,7 +14819,7 @@
         "sector": "Salud"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "PSX",
         "senal_bot": "BUY",
         "motivo": "Volumen relativo bajo",
@@ -14836,7 +14836,7 @@
         "sector": "Energía"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "MLM",
         "senal_bot": "BUY",
         "motivo": "Volumen relativo bajo",
@@ -14853,7 +14853,7 @@
         "sector": "Materiales"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "REGN",
         "senal_bot": "BUY",
         "motivo": "Volumen relativo bajo",
@@ -14870,7 +14870,7 @@
         "sector": "Salud"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "PH",
         "senal_bot": "BUY",
         "motivo": "Volumen relativo bajo",
@@ -14887,7 +14887,7 @@
         "sector": "Industrial"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "TMO",
         "senal_bot": "BUY",
         "motivo": "Volumen relativo bajo",
@@ -14904,7 +14904,7 @@
         "sector": "Salud"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "DHR",
         "senal_bot": "BUY",
         "motivo": "Volumen relativo bajo",
@@ -14921,7 +14921,7 @@
         "sector": "Salud"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "BSX",
         "senal_bot": "BUY",
         "motivo": "Volumen relativo bajo",
@@ -14938,7 +14938,7 @@
         "sector": "Salud"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "ABNB",
         "senal_bot": "BUY",
         "motivo": "Volumen relativo bajo",
@@ -14955,7 +14955,7 @@
         "sector": "Viajes"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "SPY",
         "senal_bot": "BUY",
         "motivo": "Volumen relativo bajo",
@@ -14972,7 +14972,7 @@
         "sector": "ETF Mercado"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "XLI",
         "senal_bot": "BUY",
         "motivo": "Volumen relativo bajo",
@@ -14989,7 +14989,7 @@
         "sector": "ETF Industrial"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "DAL",
         "senal_bot": "BUY",
         "motivo": "Volumen relativo bajo",
@@ -15006,7 +15006,7 @@
         "sector": "Aerolíneas"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "VOO",
         "senal_bot": "BUY",
         "motivo": "Volumen relativo bajo",
@@ -15023,7 +15023,7 @@
         "sector": "ETF Mercado"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "QQQ",
         "senal_bot": "BUY",
         "motivo": "Volumen relativo bajo",
@@ -15040,7 +15040,7 @@
         "sector": "ETF Nasdaq"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "ICE",
         "senal_bot": "BUY",
         "motivo": "Volumen relativo bajo",
@@ -15057,7 +15057,7 @@
         "sector": "Trading"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "NEM",
         "senal_bot": "BUY",
         "motivo": "Volumen relativo bajo",
@@ -15074,7 +15074,7 @@
         "sector": "Oro"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "SPGI",
         "senal_bot": "BUY",
         "motivo": "Volumen relativo bajo",
@@ -15091,7 +15091,7 @@
         "sector": "Finanzas"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "CME",
         "senal_bot": "BUY",
         "motivo": "Volumen relativo bajo",
@@ -15108,7 +15108,7 @@
         "sector": "Trading"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "ABT",
         "senal_bot": "BUY",
         "motivo": "Volumen relativo bajo",
@@ -15125,7 +15125,7 @@
         "sector": "Salud"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "DIA",
         "senal_bot": "BUY",
         "motivo": "Volumen relativo bajo",
@@ -15142,7 +15142,7 @@
         "sector": "ETF Dow"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "BLK",
         "senal_bot": "BUY",
         "motivo": "Volumen relativo bajo",
@@ -15159,7 +15159,7 @@
         "sector": "Finanzas"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "XLY",
         "senal_bot": "BUY",
         "motivo": "Volumen relativo bajo",
@@ -15176,7 +15176,7 @@
         "sector": "ETF Consumo"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "accion": "ROK",
         "senal_bot": "BUY",
         "motivo": "Volumen relativo bajo",
@@ -18204,7 +18204,7 @@
         "ultima_accion_cerrada": "IWM"
       },
       {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "capital_cerrado_usd": 5834.3,
         "capital_total_estimado_usd": 5834.3,
         "ganancia_total_estimada_usd": 834.3,
