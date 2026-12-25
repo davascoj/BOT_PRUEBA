@@ -1,5 +1,5 @@
 {
-  "actualizado": "25-12-2026 02:08 PM Colombia",
+  "actualizado": "25-12-2026 06:26 PM Colombia",
   "version_bot": "V4.8 REPORTE EJECUTIVO",
   "contexto_mercado": {
     "estado": "NEUTRO +",
@@ -18,8 +18,8 @@
         "ticker": "BTC-USD",
         "estado": "POSITIVO",
         "score": 3,
-        "mom20": 14.9,
-        "mom5": 6.52
+        "mom20": 15.9,
+        "mom5": 7.44
       },
       "CL=F": {
         "ticker": "CL=F",
@@ -32,8 +32,8 @@
         "ticker": "ETH-USD",
         "estado": "POSITIVO",
         "score": 3,
-        "mom20": 18.61,
-        "mom5": 2.26
+        "mom20": 19.6,
+        "mom5": 3.11
       },
       "QQQ": {
         "ticker": "QQQ",
@@ -88,8 +88,8 @@
       "cripto": {
         "estado": "NEUTRO +",
         "score": 3,
-        "mom20_prom": 16.75,
-        "detalle": "BTC-USD 14.9% · ETH-USD 18.61%",
+        "mom20_prom": 17.75,
+        "detalle": "BTC-USD 15.9% · ETH-USD 19.6%",
         "drivers": [
           "BTC-USD",
           "ETH-USD"
@@ -5304,12 +5304,12 @@
       "Confirmacion": "MEDIA",
       "Mercado": "NEUTRO +",
       "Contexto sector": "NEUTRO +",
-      "Drivers sector": "BTC-USD 14.9% · ETH-USD 18.61%",
+      "Drivers sector": "BTC-USD 15.9% · ETH-USD 19.6%",
       "Riesgo": "MEDIO",
       "Hot Score": "",
       "Senal": "VIGILAR",
       "Senal Bot": "HOLD",
-      "Razones": "Mercado NEUTRO +; Sector ligeramente positivo: BTC-USD 14.9% · ETH-USD 18.61%; Precio sobre MA20; RSI saludable; MACD positivo",
+      "Razones": "Mercado NEUTRO +; Sector ligeramente positivo: BTC-USD 15.9% · ETH-USD 19.6%; Precio sobre MA20; RSI saludable; MACD positivo",
       "Alertas": "Tendencia larga débil; Volumen bajo; Momentum 5D extendido; Débil vs QQQ",
       "Score calidad": 62.5
     },
@@ -8280,12 +8280,12 @@
       "Confirmacion": "BAJA",
       "Mercado": "NEUTRO +",
       "Contexto sector": "NEUTRO +",
-      "Drivers sector": "BTC-USD 14.9% · ETH-USD 18.61%",
+      "Drivers sector": "BTC-USD 15.9% · ETH-USD 19.6%",
       "Riesgo": "MEDIO",
       "Hot Score": "",
       "Senal": "NO COMPRAR",
       "Senal Bot": "SELL / EVITAR",
-      "Razones": "Mercado NEUTRO +; Sector ligeramente positivo: BTC-USD 14.9% · ETH-USD 18.61%; MA20 sobre MA50; MACD mejorando",
+      "Razones": "Mercado NEUTRO +; Sector ligeramente positivo: BTC-USD 15.9% · ETH-USD 19.6%; MA20 sobre MA50; MACD mejorando",
       "Alertas": "Precio bajo MA20; Tendencia larga débil; MACD sin confirmar; Volumen bajo; Lejos del máximo 20D",
       "Score calidad": 36.6
     },
@@ -8856,12 +8856,12 @@
       "Confirmacion": "BAJA",
       "Mercado": "NEUTRO +",
       "Contexto sector": "NEUTRO +",
-      "Drivers sector": "BTC-USD 14.9% · ETH-USD 18.61%",
+      "Drivers sector": "BTC-USD 15.9% · ETH-USD 19.6%",
       "Riesgo": "ALTO",
       "Hot Score": "",
       "Senal": "NO COMPRAR",
       "Senal Bot": "SELL / EVITAR",
-      "Razones": "Mercado NEUTRO +; Sector ligeramente positivo: BTC-USD 14.9% · ETH-USD 18.61%; RSI saludable; MACD positivo; MACD mejorando",
+      "Razones": "Mercado NEUTRO +; Sector ligeramente positivo: BTC-USD 15.9% · ETH-USD 19.6%; RSI saludable; MACD positivo; MACD mejorando",
       "Alertas": "Precio bajo MA20; Tendencia larga débil; Subida muy extendida 5D; Débil vs QQQ; Lejos del máximo 20D",
       "Score calidad": 27.0
     },
@@ -8888,12 +8888,12 @@
       "Confirmacion": "BAJA",
       "Mercado": "NEUTRO +",
       "Contexto sector": "NEUTRO +",
-      "Drivers sector": "BTC-USD 14.9% · ETH-USD 18.61%",
+      "Drivers sector": "BTC-USD 15.9% · ETH-USD 19.6%",
       "Riesgo": "ALTO",
       "Hot Score": "",
       "Senal": "NO COMPRAR",
       "Senal Bot": "SELL / EVITAR",
-      "Razones": "Mercado NEUTRO +; Sector ligeramente positivo: BTC-USD 14.9% · ETH-USD 18.61%; MACD positivo; MACD mejorando; Momentum 5D sano",
+      "Razones": "Mercado NEUTRO +; Sector ligeramente positivo: BTC-USD 15.9% · ETH-USD 19.6%; MACD positivo; MACD mejorando; Momentum 5D sano",
       "Alertas": "Precio bajo MA20; Tendencia larga débil; Volumen bajo; Débil vs QQQ; Lejos del máximo 20D",
       "Score calidad": 19.0
     },
@@ -8995,7 +8995,7 @@
     }
   ],
   "paper_trading": {
-    "updated": "25-12-2026 02:08 PM Colombia",
+    "updated": "25-12-2026 06:26 PM Colombia",
     "version": "V4.4.4",
     "engine": "PAPER_TRADING_ENGINE",
     "mode": "PAPER_ONLY_NO_REAL_ORDERS",
@@ -9022,8 +9022,8 @@
           "ticker": "BTC-USD",
           "estado": "POSITIVO",
           "score": 3,
-          "mom20": 14.9,
-          "mom5": 6.52
+          "mom20": 15.9,
+          "mom5": 7.44
         },
         "CL=F": {
           "ticker": "CL=F",
@@ -9036,8 +9036,8 @@
           "ticker": "ETH-USD",
           "estado": "POSITIVO",
           "score": 3,
-          "mom20": 18.61,
-          "mom5": 2.26
+          "mom20": 19.6,
+          "mom5": 3.11
         },
         "QQQ": {
           "ticker": "QQQ",
@@ -9092,8 +9092,8 @@
         "cripto": {
           "estado": "NEUTRO +",
           "score": 3,
-          "mom20_prom": 16.75,
-          "detalle": "BTC-USD 14.9% · ETH-USD 18.61%",
+          "mom20_prom": 17.75,
+          "detalle": "BTC-USD 15.9% · ETH-USD 19.6%",
           "drivers": [
             "BTC-USD",
             "ETH-USD"
@@ -9148,7 +9148,7 @@
     "backtest_operaciones": 300
   },
   "historial": {
-    "actualizado": "25-12-2026 02:08 PM Colombia",
+    "actualizado": "25-12-2026 06:26 PM Colombia",
     "resumen": {
       "total_operaciones": 300,
       "abiertas": 0,
