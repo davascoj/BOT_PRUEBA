@@ -1,6 +1,6 @@
 # BOT-ARQ V4.8 - Reporte Ejecutivo Automatico
 
-**Actualizado:** 2026-12-29T20:33:28Z
+**Actualizado:** 2026-12-30T01:30:39Z
 **Estado:** BLOQUEADO
 **Titular:** BOT-ARQ en modo BLOQUEADO. Mercado NEUTRO +.
 
@@ -21,11 +21,11 @@
 - Reglas operativas V4.4 en estado BLOQUEADO.
 
 ## Top oportunidades
-- GEN · BUY · score 83.2 · R/R 1.64
-- DT · BUY · score 83.1 · R/R 1.63
-- TENB · BUY · score 82.7 · R/R 1.63
-- CRWD · BUY · score 82.6 · R/R 1.63
-- ZS · BUY · score 82.5 · R/R 1.63
+- GE · BUY · score 84.7 · R/R 1.63
+- CHKP · BUY · score 83.2 · R/R 1.63
+- ROBO · BUY · score 83.2 · R/R 1.63
+- WMB · BUY · score 82.8 · R/R 1.63
+- VLO · BUY · score 82.8 · R/R 1.63
 
 ## Conclusión
 No abrir nuevas posiciones hasta que bajen riesgo, exposicion o drawdown. Mantener seguimiento de cartera abierta.
