@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-31T20:19:19Z",
+  "updated": "2027-01-01T01:27:27Z",
   "version": "V4.8",
   "status": "BLOQUEADO",
-  "headline": "BOT-ARQ en modo BLOQUEADO. Mercado DÉBIL.",
+  "headline": "BOT-ARQ en modo BLOQUEADO. Mercado NEUTRO +.",
   "summary": {
-    "mercado": "DÉBIL",
+    "mercado": "NEUTRO +",
     "estado_operativo": "BLOQUEADO",
     "capital_total_estimado_usd": 5834.3,
     "ganancia_total_estimada_usd": 834.3,
@@ -16,10 +16,61 @@
     "backtest_profit_factor": 1.14,
     "backtest_operaciones": 300
   },
-  "top_opportunities": [],
+  "top_opportunities": [
+    {
+      "ticker": "GEN",
+      "sector": "Ciberseguridad",
+      "senal_bot": "BUY STRONG",
+      "score": 96.4,
+      "riesgo": "MEDIO",
+      "rr": 1.64,
+      "precio": 34.86,
+      "objetivo": 36.97
+    },
+    {
+      "ticker": "GD",
+      "sector": "Defensa",
+      "senal_bot": "BUY STRONG",
+      "score": 92.9,
+      "riesgo": "BAJO",
+      "rr": 1.63,
+      "precio": 382.86,
+      "objetivo": 395.91
+    },
+    {
+      "ticker": "DDOG",
+      "sector": "Tecnología",
+      "senal_bot": "BUY",
+      "score": 84.9,
+      "riesgo": "BAJO",
+      "rr": 1.63,
+      "precio": 202.44,
+      "objetivo": 225.41
+    },
+    {
+      "ticker": "FSLY",
+      "sector": "Tecnología",
+      "senal_bot": "BUY",
+      "score": 84.7,
+      "riesgo": "MEDIO",
+      "rr": 1.63,
+      "precio": 21.67,
+      "objetivo": 24.33
+    },
+    {
+      "ticker": "IONQ",
+      "sector": "Computación cuántica",
+      "senal_bot": "BUY",
+      "score": 84.5,
+      "riesgo": "MEDIO",
+      "rr": 1.63,
+      "precio": 33.92,
+      "objetivo": 39.98
+    }
+  ],
   "open_positions": [],
   "alerts": [
-    "Estado operativo BLOQUEADO: SIN BLOQUEOS",
+    "Estado operativo BLOQUEADO: Volumen relativo bajo",
     "1 tickers omitidos por fallos de datos.",
     "Diagnóstico general marca riesgo ALTO.",
     "Reglas operativas V4.4 en estado BLOQUEADO."
